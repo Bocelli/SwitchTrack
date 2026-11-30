@@ -1,5 +1,70 @@
 [
   {
+    "id": "pixelheroscramble-plus-3199745",
+    "title": "PixelHeroScramble Plus",
+    "platform": "switch",
+    "titleId": "01003320244DC000",
+    "publisher": "oneoreight",
+    "releaseDate": "2026-11-30",
+    "status": "released",
+    "genres": [
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nl48whknzx0hboa8bqfw",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/PixelHeroScramble-Plus-3199745.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-30T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-11-30",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winx-club-moonlight-quest-3244107",
+    "title": "Winx Club - Moonlight Quest",
+    "platform": "switch",
+    "titleId": "010052002750A000",
+    "publisher": "Balio Studio",
+    "releaseDate": "2026-11-30",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Party"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zsjqdgdccgdj3ozuxrnm",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Winx-Club-Moonlight-Quest-3244107.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-30T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-11-30",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "100th-dawn-farm-defense-3230903",
     "title": "100th Dawn: Farm & Defense",
     "platform": "switch",
@@ -29,6 +94,37 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abc-dragons-educational-games-for-kids-3252256",
+    "title": "ABC Dragons: Educational Games for Kids",
+    "platform": "switch",
+    "titleId": "010084F02A24A000",
+    "publisher": "Didactoons",
+    "releaseDate": "2026-11-27",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Educativo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ym2wk87y14j1ozbvfsap",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/ABC-Dragons-Educational-Games-for-Kids-3252256.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-27T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-27",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un drago, un incantesimo e tante lettere da scoprire! I bambini imparano giocando, esplorando e dando spazio alla creatività in un mondo magico popolato da personag",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -382,6 +478,36 @@
     ]
   },
   {
+    "id": "console-archives-mezase-senkyu-oh-3253528",
+    "title": "Console Archives Mezase! SENKYU-OH",
+    "platform": "switch2",
+    "titleId": "04008B5027A3A000",
+    "publisher": "HAMSTER",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mixb17sppeqk5kbueexs",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Console-Archives-Mezase-SENKYU-OH-3253528.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Triple the fun with two different game modes and a battle mode!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "marupoyo-the-round-chick-s-adventure-6000",
     "title": "Marupoyo: The Round Chick's Adventure",
     "platform": "switch",
@@ -464,6 +590,39 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "misblood-3233484",
+    "title": "Misblood",
+    "platform": "switch",
+    "titleId": "010025B027D58000",
+    "publisher": "GAME NACIONAL",
+    "releaseDate": "2026-11-21",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rszy8pshqjuj6rjza7yj",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Misblood-3233484.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-21T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-21",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Azione sfrenata, combattimenti brutali e furti d'auto! Sempre in inferiorità numerica, fatti strada attraverso scenari impegnativi ed elimina tutti i nemici, finché non ne resterà uno in piedi.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -1037,6 +1196,36 @@
     ]
   },
   {
+    "id": "umami-3235815",
+    "title": "UMAMI",
+    "platform": "switch",
+    "titleId": "01005F00279C2000",
+    "publisher": "Mimmox",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/winjwtciavdrq0av50q9",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/UMAMI-3235815.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un puzzle 3D rilassante, a tema cibo.\nSistema blocchi di legno e crea deliziose scenette.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "unicorn-academy-island-of-magic-3214101",
     "title": "Unicorn Academy: Island of Magic",
     "platform": "switch",
@@ -1194,6 +1383,38 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Potenzia il tuo personaggio\nEsplora la mappa\nTrova oggetti da collezione",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mr-sticky-s-ragdoll-launch-3236513",
+    "title": "Mr Sticky's Ragdoll Launch",
+    "platform": "switch",
+    "titleId": "0100D28028D44000",
+    "publisher": "Ratalaika Games",
+    "releaseDate": "2026-11-13",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wanitrmvz3wtblteepos",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Mr-Sticky-s-Ragdoll-Launch-3236513.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-13T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-13",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Dondola, lanciati e sopravvivi!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -2322,6 +2543,71 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Riuscirai a ricordare ogni dettaglio?",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emoji-killer-space-rampage-3236525",
+    "title": "Emoji Killer - Space Rampage",
+    "platform": "switch",
+    "titleId": "0100C20028D4C000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-11-12",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hwbkpvdxlcy56lp0mqly",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Emoji-Killer-Space-Rampage-3236525.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-12T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-12",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Spara, schiva, uccidi, potenzia, sblocca... non lasciare che nessuna emoji sfugga!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fluffy-friends-counting-farm-3236709",
+    "title": "Fluffy Friends - Counting Farm",
+    "platform": "switch",
+    "titleId": "0100E1D027F4C000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-11-12",
+    "status": "released",
+    "genres": [
+      "Educativo",
+      "Lifestyle",
+      "Study",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mvtmng2ymem0nt2ko3mu",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Fluffy-Friends-Counting-Farm-3236709.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-12T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-12",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "15 minigiochi per bambini in età prescolare con adorabili animali da fattoria!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -5946,6 +6232,39 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Accedi al Turno. Controlla le Telecamere. Sopravvivi fino alle 7 del Mattino.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "space-rock-breaker-3237765",
+    "title": "Space Rock Breaker",
+    "platform": "switch",
+    "titleId": "010044102AA1A000",
+    "publisher": "Games Harbor",
+    "releaseDate": "2026-10-30",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/sanywu9uuvmfpg5ezham",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Space-Rock-Breaker-3237765.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-10-30T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-10-30",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Space Rock Breaker è una breve esperienza incrementale. Estrai asteroidi con armi potenti, passa il minerale nella macchina Plinko e usa le ricompense per aumentare la tua potenza.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -700682,45 +701001,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "pixelheroscramble-plus-3199745",
-    "title": "PixelHeroScramble Plus",
-    "platform": "switch",
-    "titleId": "01003320244DC000",
-    "publisher": "oneoreight",
-    "releaseDate": "2026-11-30",
-    "status": "upcoming",
-    "genres": [
-      "Simulazione",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nl48whknzx0hboa8bqfw",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/PixelHeroScramble-Plus-3199745.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-11-30T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "winx-club-moonlight-quest-3244107",
-    "title": "Winx Club - Moonlight Quest",
-    "platform": "switch",
-    "titleId": "010052002750A000",
-    "publisher": "Balio Studio",
-    "releaseDate": "2026-11-30",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Party"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zsjqdgdccgdj3ozuxrnm",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Winx-Club-Moonlight-Quest-3244107.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-11-30T12:00:00Z",
-    "updates": []
   },
   {
     "id": "hela-of-mice-magic-3211796",
