@@ -1,5 +1,600 @@
 [
   {
+    "id": "rayman-legends-retold-3110638",
+    "title": "Rayman Legends Retold",
+    "platform": "switch2",
+    "titleId": "04003B8026092000",
+    "publisher": "Ubisoft",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Multiplayer",
+      "Platform"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/raymanlegendsretold/16x9_RaymanLegendsRetold_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Rayman-Legends-Retold-3110638.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remothered-red-nun-s-legacy-3202733",
+    "title": "Remothered: Red Nun's Legacy",
+    "platform": "switch2",
+    "titleId": "040053E027B16000",
+    "publisher": "Stormind Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ckajpuzg1srlcplz2sgj",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-3202733.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "waltz-and-jam-3217729",
+    "title": "Waltz and Jam",
+    "platform": "switch2",
+    "titleId": "0400D4002877C000",
+    "publisher": "Flyway Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Avventura",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/a81z3wldma6c7tfwgcgj",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Waltz-and-Jam-3217729.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bloodrush-undying-wish-3236501",
+    "title": "BloodRush: Undying Wish",
+    "platform": "switch",
+    "titleId": "0100F0702A0A6000",
+    "publisher": "NUNTIUS GAMES",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Picchiaduro"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w8kf2xfamsek7n9ziru5",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/BloodRush-Undying-Wish-3236501.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-dark-queen-of-mortholme-3225158",
+    "title": "The Dark Queen of Mortholme",
+    "platform": "switch",
+    "titleId": "0100832029F26000",
+    "publisher": "Rhine Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/cqf69qnjuadsrx1dd4uk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Dark-Queen-of-Mortholme-3225158.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thief-the-dark-project-remastered-nintendo-switch-2-edition-3234045",
+    "title": "Thief: The Dark Project Remastered: Nintendo Switch™ 2 Edition",
+    "platform": "switch2",
+    "titleId": "010011B029276000",
+    "publisher": "Atari",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/j0wambuhgrsoqspjolcq",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Nintendo-Switch-2-Edition/Thief-The-Dark-Project-Remastered-Nintendo-Switch-2-Edition-3234045.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "himegimi-detective-3248450",
+    "title": "Himegimi Detective",
+    "platform": "switch",
+    "titleId": "0100B38025522000",
+    "publisher": "YOX-Project",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/exiwvdh4avppn6dnsk7d",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Himegimi-Detective-3248450.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-ascent-ultimate-edition-3194265",
+    "title": "THE ASCENT ULTIMATE EDITION",
+    "platform": "switch2",
+    "titleId": "0400660027DA2000",
+    "publisher": "KRAFTON",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "RPG",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hsjpgay3pnzqey6la5je",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/THE-ASCENT-ULTIMATE-EDITION-3194265.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eriksholm-the-stolen-dream-3248173",
+    "title": "Eriksholm: The Stolen Dream",
+    "platform": "switch2",
+    "titleId": "040016F02A26E000",
+    "publisher": "Nordcurrent",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fgozuvew6duuzd44fvlr",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Eriksholm-The-Stolen-Dream-3248173.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-wolf-among-us-remastered-3252901",
+    "title": "The Wolf Among Us Remastered",
+    "platform": "switch",
+    "titleId": "0100E000276F6000",
+    "publisher": "Telltale",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Avventura",
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qj19likvdrtbn6iiuyto",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Wolf-Among-Us-Remastered-3252901.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thief-the-dark-project-remastered-digital-deluxe-edition-3234069",
+    "title": "Thief: The Dark Project Remastered - Digital Deluxe Edition",
+    "platform": "switch",
+    "titleId": "01005D702AFD6000",
+    "publisher": "Atari",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pwt2v80jy7clxebzrtg6",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Thief-The-Dark-Project-Remastered-Digital-Deluxe-Edition-3234069.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "backrooms-splatter-3236758",
+    "title": "Backrooms Splatter",
+    "platform": "switch",
+    "titleId": "01006B302A99A000",
+    "publisher": "RandomSpin Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Multiplayer",
+      "Rompicapo",
+      "Sparatutto in prima persona"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lirfrv6fdwveewohcfpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Backrooms-Splatter-3236758.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roombattle-3238305",
+    "title": "Roombattle",
+    "platform": "switch",
+    "titleId": "01002FC029204000",
+    "publisher": "Flynns Arcade",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Corse",
+      "Picchiaduro",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/majyizwfkcq5azh0j38h",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Roombattle-3238305.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thief-the-dark-project-remastered-digital-deluxe-edition-bundle-3255774",
+    "title": "Thief: The Dark Project Remastered: Digital Deluxe Edition Bundle",
+    "platform": "switch",
+    "titleId": "70070000041783",
+    "publisher": "Atari",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Rompicapo"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/thiefthedarkprojectremastereddigitaldeluxeeditionbundle/16x9_ThiefTheDarkProjectRemasteredDigitalDeluxeEditionBundle_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Thief-The-Dark-Project-Remastered-Digital-Deluxe-Edition-Bundle-3255774.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hypogea-3239973",
+    "title": "Hypogea",
+    "platform": "switch",
+    "titleId": "0100AF2029F58000",
+    "publisher": "Source Macchiato",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Platform",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/whp8bbfyxeivhtvytzt6",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Hypogea-3239973.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "million-depth-3240654",
+    "title": "Million Depth",
+    "platform": "switch",
+    "titleId": "0100896028E9E000",
+    "publisher": "PLAYISM",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xngqkbkvpqj8v2d9sbxy",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Million-Depth-3240654.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragon-quest-monsters-il-regno-sfiorito-0000",
+    "title": "DRAGON QUEST MONSTERS: Il regno sfiorito",
+    "platform": "switch2",
+    "titleId": "01000F1021FB0000",
+    "publisher": "SQUARE ENIX",
+    "releaseDate": "2026-12-03",
+    "genres": [
+      "Gioco di ruolo (RPG)"
+    ],
+    "coverImage": "/covers/dragon-quest-monsters.jpg",
+    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000092409",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 0,
+    "lastUpdated": "2026-12-03T00:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "fall-up-8000",
+    "title": "Fall Up",
+    "platform": "switch",
+    "titleId": "01005C1023928000",
+    "publisher": "Astrolabe Games",
+    "releaseDate": "2026-12-03",
+    "genres": [
+      "Azione",
+      "Avventura"
+    ],
+    "coverImage": "/covers/fall-up.jpg",
+    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000098134",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 0,
+    "lastUpdated": "2026-12-03T00:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "the-great-villainess-strategy-of-lily-3251065",
+    "title": "The Great Villainess: Strategy of Lily",
+    "platform": "switch2",
+    "titleId": "040053B027374000",
+    "publisher": "Alliance Arts",
+    "releaseDate": "2026-12-02",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xpztwyjjjbuhnfuqkykn",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/The-Great-Villainess-Strategy-of-Lily-3251065.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-02T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-02",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "hela-of-mice-magic-3211796",
     "title": "Hela: of Mice & Magic",
     "platform": "switch2",
@@ -793,6 +1388,165 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "He smiles like he loves you. He watches like he owns you.\nCan you survive a guy who wants you all to himself?",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cheerleaders-boys-naughty-school-spirit-3242249",
+    "title": "Cheerleaders Boys: Naughty School Spirit",
+    "platform": "switch",
+    "titleId": "01004A902A4F0000",
+    "publisher": "Red Fables",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Comunicazione",
+      "Lifestyle",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/y6c8ww9cmu6mnd8g41cq",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Cheerleaders-Boys-Naughty-School-Spirit-3242249.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "A squad of guys cheering only for you. \nPlay their games, earn their attention and unlock exclusive images!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thrifty-business-3248233",
+    "title": "Thrifty Business",
+    "platform": "switch",
+    "titleId": "0100B65029C7E000",
+    "publisher": "Spellgarden Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Shop Shop",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kgfyvp3hwzaxri67pva6",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Thrifty-Business-3248233.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Ha aperto un nuovo negozio dell’usato in città, e indovina un po': tocca a te gestirlo!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "one-room-zombie-3242121",
+    "title": "ONE-ROOM ZOMBIE",
+    "platform": "switch",
+    "titleId": "010034002A90C000",
+    "publisher": "AlignmentSharp",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/z1fgrhdjk3irwhtha7vw",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/ONE-ROOM-ZOMBIE-3242121.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Combatti contro orde di zombi in un monolocale!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "my-pet-seduced-me-save-animal-boys-from-the-monster-3256883",
+    "title": "My Pet Seduced Me: Save Animal Boys from the Monster",
+    "platform": "switch",
+    "titleId": "0100F73027D8C000",
+    "publisher": "Red Fables",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Lifestyle",
+      "RPG",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mjz8unmnq7q1gp9y3sap",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/My-Pet-Seduced-Me-Save-Animal-Boys-from-the-Monster-3256883.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Your pet came back as a cute guy with ears and a tail. \nNow he needs you to save the others.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "joy-piano-step-by-step-3252304",
+    "title": "Joy Piano: Step by Step",
+    "platform": "switch",
+    "titleId": "01001AF02B3DE000",
+    "publisher": "GaniTani",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Educativo",
+      "Musica",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fmpmqic7q13tyb4idqqc",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Joy-Piano-Step-by-Step-3252304.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Dal piacere di seguire le note alle melodie a due mani. Il tuo primo viaggio al pianoforte, un passo alla volta.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -1929,6 +2683,229 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Salvateli tutti!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pack-the-cats-3240718",
+    "title": "Pack The Cats",
+    "platform": "switch",
+    "titleId": "0100E7802AB0A000",
+    "publisher": "REDDEER.GAMES",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Rompicapo",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kcwuy7dxudplkqvgrrl1",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Pack-The-Cats-3240718.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Una scatola. Troppi gatti. Assolutamente nessuno spazio personale. Riuscire a farceli stare tutti? Questa è la sfida di questo accogliente gioco di puzzle!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "casual-mystery-solving-1-minute-detective-mysteries-3252214",
+    "title": "Casual Mystery Solving ： 1-Minute Detective Mysteries",
+    "platform": "switch",
+    "titleId": "01008DA02AD3A000",
+    "publisher": "TT",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Rompicapo",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xjl8jq1vrdhlok1zgaec",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Casual-Mystery-Solving-1-Minute-Detective-Mysteries-3252214.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Trova l’anomalia e risolvi il caso!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gyaru-tropical-vacation-memories-of-endless-summer-3257591",
+    "title": "Gyaru Tropical Vacation Memories of Endless Summer",
+    "platform": "switch",
+    "titleId": "01005DE02A53A000",
+    "publisher": "MASK",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Party",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qrzwgkhhkap4fra4jh79",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Gyaru-Tropical-Vacation-Memories-of-Endless-Summer-3257591.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Riuscirai a ricordare le vacanze tropicali?",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "test-tube-water-sort-quiz-can-you-sort-the-colors-in-the-fewest-moves-3257343",
+    "title": "Test Tube Water Sort Quiz: Can You Sort the Colors in the Fewest Moves?",
+    "platform": "switch",
+    "titleId": "01003F002AAE6000",
+    "publisher": "TT",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Rompicapo",
+      "Study",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/cza1n2z38sbhzyqwatmp",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Test-Tube-Water-Sort-Quiz-Can-You-Sort-the-Colors-in-the-Fewest-Moves-3257343.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Riesci a trovare il minor numero di mosse?",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spin-girlfriend-secret-date-at-the-water-park-3257340",
+    "title": "Spin Girlfriend! ~Secret Date at the Water Park~",
+    "platform": "switch",
+    "titleId": "01005E702AADA000",
+    "publisher": "MASK",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Rompicapo",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lxw05bhzk2kxak2v7wxv",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Spin-Girlfriend-Secret-Date-at-the-Water-Park--3257340.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un appuntamento segreto?",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "head-over-heels-fantasy-world-montage-puzzle-from-the-saint-to-monster-girls-3242059",
+    "title": "Head-Over-Heels! Fantasy World Montage Puzzle ~From the Saint to Monster Girls~",
+    "platform": "switch",
+    "titleId": "0100CCB02AAD8000",
+    "publisher": "MASK",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Rompicapo",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/l7yjgywisvbksohsbtlh",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Head-Over-Heels-Fantasy-World-Montage-Puzzle-From-the-Saint-to-Monster-Girls--3242059.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Ehi… mi stai guardando davvero? ♥",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hentai-search-find-the-banana-3257289",
+    "title": "HENTAI Search: Find the Banana!",
+    "platform": "switch",
+    "titleId": "0100CDE02A80E000",
+    "publisher": "MASK",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Comunicazione",
+      "Party",
+      "Rompicapo",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/gofkeyjfwulhpvzd95my",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/HENTAI-Search-Find-the-Banana--3257289.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Riuscirai a trovare l’unica banana?",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -3538,6 +4515,101 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Una nuova avventura ti aspetta dietro ogni curva. Parti con il tuo fuoristrada alla scoperta di foreste, fiumi e passi di montagna.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-paddle-guys-3257589",
+    "title": "The Paddle guys",
+    "platform": "switch",
+    "titleId": "0100CD1029F5C000",
+    "publisher": "Elusor",
+    "releaseDate": "2026-11-12",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/b0lpflcenb1vm8b2kxe7",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Paddle-guys-3257589.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-12T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-12",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Crazy rafting for 1–4 players. Paddle in sync — or flip over!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "color-jelly-3240784",
+    "title": "Color Jelly",
+    "platform": "switch",
+    "titleId": "010024202AA92000",
+    "publisher": "Eathrabaria",
+    "releaseDate": "2026-11-12",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jq3bvb4frediedebuage",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Color-Jelly-3240784.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-12T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-12",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Match colourful jelly pieces, create satisfying chains, and trigger explosive combos in a bright puzzle adventure. Plan your moves carefully, clear each goal, and keep the board from filling up.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i-am-busy-chopping-trees-3242157",
+    "title": " I Am Busy Chopping Trees",
+    "platform": "switch",
+    "titleId": "0100ADC02ADC8000",
+    "publisher": "RandomSpin Games",
+    "releaseDate": "2026-11-12",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bx6tljacfbkr02yc3buo",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/I-Am-Busy-Chopping-Trees-3242157.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-12T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-12",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Sorry, can't talk right now. There's a whole forest out there, and it isn't going to chop itself.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -12794,6 +13866,40 @@
         "title": "Lancio Ufficiale Nintendo Switch 2",
         "changelog": [
           "Debutto storico del franchise RuneScape su console Nintendo con il survival open-world co-op ambientato nel continente di Ashenfall."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-road-of-dust-and-sorrow",
+    "title": "The Road of Dust and Sorrow",
+    "platform": "both",
+    "titleId": "01004C201FC90000",
+    "publisher": "Team 17",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Narrativo",
+      "Post-apocalittico"
+    ],
+    "coverImage": "/covers/road-of-dust-and-sorrow.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch/The-Road-of-Dust-and-Sorrow-2971000.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-10-18T10:00:00Z",
+    "aliases": [
+      "road of dust and sorrow",
+      "polvere e dolore"
+    ],
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Annuncio Ufficiale Team 17",
+        "changelog": [
+          "Viaggio narrativo emotivo attraverso terre desolate con scelte morali permanenti."
         ]
       }
     ]
@@ -41024,7 +42130,7 @@
   {
     "id": "palia-2000",
     "title": "Palia",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "01007D8018FE2000",
     "publisher": "Singularity 6",
     "releaseDate": "2023-12-14",
@@ -702096,414 +703202,6 @@
     ]
   },
   {
-    "id": "the-great-villainess-strategy-of-lily-3251065",
-    "title": "The Great Villainess: Strategy of Lily",
-    "platform": "switch2",
-    "titleId": "040053B027374000",
-    "publisher": "Alliance Arts",
-    "releaseDate": "2026-12-02",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Simulazione",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xpztwyjjjbuhnfuqkykn",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/The-Great-Villainess-Strategy-of-Lily-3251065.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-02T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "dragon-quest-monsters-il-regno-sfiorito-0000",
-    "title": "DRAGON QUEST MONSTERS: Il regno sfiorito",
-    "platform": "switch2",
-    "titleId": "01000F1021FB0000",
-    "publisher": "SQUARE ENIX",
-    "releaseDate": "2026-12-03",
-    "genres": [
-      "Gioco di ruolo (RPG)"
-    ],
-    "coverImage": "/covers/dragon-quest-monsters.jpg",
-    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000092409",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 0,
-    "lastUpdated": "2026-12-03T00:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "fall-up-8000",
-    "title": "Fall Up",
-    "platform": "switch",
-    "titleId": "01005C1023928000",
-    "publisher": "Astrolabe Games",
-    "releaseDate": "2026-12-03",
-    "genres": [
-      "Azione",
-      "Avventura"
-    ],
-    "coverImage": "/covers/fall-up.jpg",
-    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000098134",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 0,
-    "lastUpdated": "2026-12-03T00:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "the-road-of-dust-and-sorrow",
-    "title": "The Road of Dust and Sorrow",
-    "platform": "both",
-    "titleId": "01004C201FC90000",
-    "publisher": "Team 17",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Narrativo",
-      "Post-apocalittico"
-    ],
-    "coverImage": "/covers/road-of-dust-and-sorrow.jpg",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch/The-Road-of-Dust-and-Sorrow-2971000.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-10-18T10:00:00Z",
-    "aliases": [
-      "road of dust and sorrow",
-      "polvere e dolore"
-    ],
-    "updates": [
-      {
-        "version": "v1.0.0",
-        "releaseDate": "2026-12-03",
-        "type": "major",
-        "title": "Annuncio Ufficiale Team 17",
-        "changelog": [
-          "Viaggio narrativo emotivo attraverso terre desolate con scelte morali permanenti."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "rayman-legends-retold-3110638",
-    "title": "Rayman Legends Retold",
-    "platform": "switch2",
-    "titleId": "04003B8026092000",
-    "publisher": "Ubisoft",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Multiplayer",
-      "Platform"
-    ],
-    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/raymanlegendsretold/16x9_RaymanLegendsRetold_image500w.jpg",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Rayman-Legends-Retold-3110638.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "remothered-red-nun-s-legacy-3202733",
-    "title": "Remothered: Red Nun's Legacy",
-    "platform": "switch2",
-    "titleId": "040053E027B16000",
-    "publisher": "Stormind Games",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ckajpuzg1srlcplz2sgj",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-3202733.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "waltz-and-jam-3217729",
-    "title": "Waltz and Jam",
-    "platform": "switch2",
-    "titleId": "0400D4002877C000",
-    "publisher": "Flyway Games",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Avventura",
-      "Azione",
-      "Platform"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/a81z3wldma6c7tfwgcgj",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Waltz-and-Jam-3217729.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "bloodrush-undying-wish-3236501",
-    "title": "BloodRush: Undying Wish",
-    "platform": "switch",
-    "titleId": "0100F0702A0A6000",
-    "publisher": "NUNTIUS GAMES",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Picchiaduro"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w8kf2xfamsek7n9ziru5",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/BloodRush-Undying-Wish-3236501.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "the-dark-queen-of-mortholme-3225158",
-    "title": "The Dark Queen of Mortholme",
-    "platform": "switch",
-    "titleId": "0100832029F26000",
-    "publisher": "Rhine Games",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Azione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/cqf69qnjuadsrx1dd4uk",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Dark-Queen-of-Mortholme-3225158.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "thief-the-dark-project-remastered-nintendo-switch-2-edition-3234045",
-    "title": "Thief: The Dark Project Remastered: Nintendo Switch™ 2 Edition",
-    "platform": "switch2",
-    "titleId": "010011B029276000",
-    "publisher": "Atari",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/j0wambuhgrsoqspjolcq",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Nintendo-Switch-2-Edition/Thief-The-Dark-Project-Remastered-Nintendo-Switch-2-Edition-3234045.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "himegimi-detective-3248450",
-    "title": "Himegimi Detective",
-    "platform": "switch",
-    "titleId": "0100B38025522000",
-    "publisher": "YOX-Project",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Avventura"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/exiwvdh4avppn6dnsk7d",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Himegimi-Detective-3248450.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "the-ascent-ultimate-edition-3194265",
-    "title": "THE ASCENT ULTIMATE EDITION",
-    "platform": "switch2",
-    "titleId": "0400660027DA2000",
-    "publisher": "KRAFTON",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "RPG",
-      "Sparatutto"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hsjpgay3pnzqey6la5je",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/THE-ASCENT-ULTIMATE-EDITION-3194265.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "eriksholm-the-stolen-dream-3248173",
-    "title": "Eriksholm: The Stolen Dream",
-    "platform": "switch2",
-    "titleId": "040016F02A26E000",
-    "publisher": "Nordcurrent",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fgozuvew6duuzd44fvlr",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Eriksholm-The-Stolen-Dream-3248173.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "the-wolf-among-us-remastered-3252901",
-    "title": "The Wolf Among Us Remastered",
-    "platform": "switch",
-    "titleId": "0100E000276F6000",
-    "publisher": "Telltale",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Arcade",
-      "Avventura",
-      "RPG"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qj19likvdrtbn6iiuyto",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Wolf-Among-Us-Remastered-3252901.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "thief-the-dark-project-remastered-digital-deluxe-edition-3234069",
-    "title": "Thief: The Dark Project Remastered - Digital Deluxe Edition",
-    "platform": "switch",
-    "titleId": "01005D702AFD6000",
-    "publisher": "Atari",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Rompicapo"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pwt2v80jy7clxebzrtg6",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Thief-The-Dark-Project-Remastered-Digital-Deluxe-Edition-3234069.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "backrooms-splatter-3236758",
-    "title": "Backrooms Splatter",
-    "platform": "switch",
-    "titleId": "01006B302A99A000",
-    "publisher": "RandomSpin Games",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "Multiplayer",
-      "Rompicapo",
-      "Sparatutto in prima persona"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lirfrv6fdwveewohcfpg",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Backrooms-Splatter-3236758.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "roombattle-3238305",
-    "title": "Roombattle",
-    "platform": "switch",
-    "titleId": "01002FC029204000",
-    "publisher": "Flynns Arcade",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "Corse",
-      "Picchiaduro",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/majyizwfkcq5azh0j38h",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Roombattle-3238305.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "thief-the-dark-project-remastered-digital-deluxe-edition-bundle-3255774",
-    "title": "Thief: The Dark Project Remastered: Digital Deluxe Edition Bundle",
-    "platform": "switch",
-    "titleId": "70070000041783",
-    "publisher": "Atari",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Rompicapo"
-    ],
-    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/thiefthedarkprojectremastereddigitaldeluxeeditionbundle/16x9_ThiefTheDarkProjectRemasteredDigitalDeluxeEditionBundle_image500w.jpg",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Thief-The-Dark-Project-Remastered-Digital-Deluxe-Edition-Bundle-3255774.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "hypogea-3239973",
-    "title": "Hypogea",
-    "platform": "switch",
-    "titleId": "0100AF2029F58000",
-    "publisher": "Source Macchiato",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Platform",
-      "Rompicapo"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/whp8bbfyxeivhtvytzt6",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Hypogea-3239973.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "million-depth-3240654",
-    "title": "Million Depth",
-    "platform": "switch",
-    "titleId": "0100896028E9E000",
-    "publisher": "PLAYISM",
-    "releaseDate": "2026-12-03",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xngqkbkvpqj8v2d9sbxy",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Million-Depth-3240654.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-03T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "monster-hunter-wilds-3183709",
     "title": "Monster Hunter Wilds",
     "platform": "switch2",
@@ -702579,6 +703277,27 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/gxictuoy2g1jzwy5t3hr",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Garbage-Man-3230981.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-05T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "clovalia-sunlit-isle-3257003",
+    "title": "Clovalia: Sunlit Isle",
+    "platform": "switch",
+    "titleId": "0100FF202AA52000",
+    "publisher": "Downmeadowstreet",
+    "releaseDate": "2026-12-05",
+    "status": "upcoming",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/x3kdmjet74clz9z0txtv",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Clovalia-Sunlit-Isle-3257003.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-05T12:00:00Z",
@@ -702738,6 +703457,25 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hwu872oddaffmoncootl",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/YAMIGATARI-FOR3ST-3238265.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-09T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "parcel-simulator-3243995",
+    "title": "Parcel Simulator",
+    "platform": "switch2",
+    "titleId": "0400087028F00000",
+    "publisher": "Fellow Traveller",
+    "releaseDate": "2026-12-09",
+    "status": "upcoming",
+    "genres": [
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ylrtb3hr48pg7uxveaid",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Parcel-Simulator-3243995.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-09T12:00:00Z",
@@ -703257,6 +703995,26 @@
     "updates": []
   },
   {
+    "id": "mars-clicker-3240793",
+    "title": "Mars Clicker",
+    "platform": "switch",
+    "titleId": "010010C0295DA000",
+    "publisher": "Adrian Corbalan Soria",
+    "releaseDate": "2027-01-07",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rgqqlvf7kmqaz4mpczy6",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Mars-Clicker-3240793.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-07T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "13z-zodiac-trials",
     "title": "13Z: The Zodiac Trials",
     "platform": "both",
@@ -703657,6 +704415,26 @@
         ]
       }
     ]
+  },
+  {
+    "id": "code-bunny-3255979",
+    "title": "CODE Bunny",
+    "platform": "switch",
+    "titleId": "0100C00024FE8000",
+    "publisher": "NUNTIUS GAMES",
+    "releaseDate": "2027-02-04",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/y3skaonalxe6u3bm1kgf",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/CODE-Bunny-3255979.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-02-04T12:00:00Z",
+    "updates": []
   },
   {
     "id": "astonishia-story-2000",
@@ -704126,6 +704904,24 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ahfdqowmy6kirsjfiizf",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch/The-Grimm-Reapress-and-the-Drearytale-Monster-3231954.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-05-13T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "the-eminence-in-shadow-phantom-echoes-3255100",
+    "title": "The Eminence in Shadow: Phantom Echoes",
+    "platform": "switch2",
+    "titleId": "0400318029A1C000",
+    "publisher": "NIS America",
+    "releaseDate": "2027-05-13",
+    "status": "upcoming",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pg7tpuuos7a9ohslnkze",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/The-Eminence-in-Shadow-Phantom-Echoes-3255100.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-05-13T12:00:00Z",
