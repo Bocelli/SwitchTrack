@@ -1,5 +1,72 @@
 [
   {
+    "id": "garbage-man-3230981",
+    "title": "Garbage Man",
+    "platform": "switch",
+    "titleId": "01006DB02A292000",
+    "publisher": "GAME NACIONAL",
+    "releaseDate": "2026-12-05",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Azione",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/gxictuoy2g1jzwy5t3hr",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Garbage-Man-3230981.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-05T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-05",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clovalia-sunlit-isle-3257003",
+    "title": "Clovalia: Sunlit Isle",
+    "platform": "switch",
+    "titleId": "0100FF202AA52000",
+    "publisher": "Downmeadowstreet",
+    "releaseDate": "2026-12-05",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/x3kdmjet74clz9z0txtv",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Clovalia-Sunlit-Isle-3257003.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-05T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-05",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "monster-hunter-wilds-3183709",
     "title": "Monster Hunter Wilds",
     "platform": "switch2",
@@ -95,6 +162,39 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "larsgadiel-3239313",
+    "title": "LarsGadiel",
+    "platform": "switch",
+    "titleId": "0100D5F02ACE6000",
+    "publisher": "COWCAT",
+    "releaseDate": "2026-12-04",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Platform",
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fdqffvmlch1qmvxu2otx",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/LarsGadiel-3239313.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-04T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-04",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Il prequel perduto a 8 bit di Xenon Valkyrie.\nUn enorme mondo labirintico da esplorare!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -690,6 +790,132 @@
     ]
   },
   {
+    "id": "rayman-legends-retold-deluxe-edition-3260773",
+    "title": "Rayman Legends Retold Deluxe Edition",
+    "platform": "switch2",
+    "titleId": "70070000036242",
+    "publisher": "Ubisoft",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/raymanlegendsretolddeluxeedition/16x9_RaymanLegendsRetoldDeluxeEdition_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Rayman-Legends-Retold-Deluxe-Edition-3260773.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Rayman Legends Retold Deluxe Edition include: - Il gioco base - Rayman Origins: Enhanced Edition - Il Pacchetto Retro, che include 4 costumi per Rayman, Globox, Barbara e Grand Minimus, ispirati dai personaggi del primo Rayman, pubblicato nel 199",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aery-four-seasons-3248693",
+    "title": "Aery - Four Seasons",
+    "platform": "switch",
+    "titleId": "0100BD70292CE000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Corse",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/v5wzdheyr0ooy3trn7af",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Aery-Four-Seasons-3248693.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "In questo gioco di esplorazione in volo basato sulla narrazione, vesti i panni di un minuscolo spirito dalle sembianze di uccello che fluttua attraverso le quattro stagioni.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "santa-christmas-story-3-north-pole-rescue-3246692",
+    "title": "Santa Christmas Story 3 North Pole Rescue",
+    "platform": "switch",
+    "titleId": "010063C02A1F8000",
+    "publisher": "Eclipse Interactive",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/i18eoktjpduounmu3fqe",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Santa-Christmas-Story-3-North-Pole-Rescue-3246692.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Inizia una nuova avventura natalizia! Raccogli i regali, sconfiggi i nemici e affronta il potente orso polare per salvare il Natale!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thysiastery-3246546",
+    "title": "THYSIASTERY",
+    "platform": "switch",
+    "titleId": "0100BAB029194000",
+    "publisher": "DIRGA Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pcwopjuh1cghdeov8tyt",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/THYSIASTERY-3246546.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Command a party of bearers of the Brand, drawn into a vast Labyrinth. Recruit while exploring the Labyrinth in hope of finding a way out, its secrets will be revealed as you go deeper.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "dragon-quest-monsters-il-regno-sfiorito-0000",
     "title": "DRAGON QUEST MONSTERS: Il regno sfiorito",
     "platform": "switch2",
@@ -1043,6 +1269,39 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Costruisci la Fattoria dei Tuoi Sogni!\nColtiva, Raccogli e Prospera!\nDiventa il Miglior Agricoltore!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "18-in-1-cozy-games-mega-collection-3260755",
+    "title": "18 in 1 Cozy Games Mega Collection",
+    "platform": "switch",
+    "titleId": "70070000041477",
+    "publisher": "Baltoro Games",
+    "releaseDate": "2026-11-27",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Rompicapo",
+      "Sport"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/18in1cozygamesmegacollection/16x9_18In1CozyGamesMegaCollection_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/18-in-1-Cozy-Games-Mega-Collection-3260755.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-27T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-27",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "18 giochi. Sorrisi infiniti. Puro divertimento e coccole!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -1908,6 +2167,281 @@
     ]
   },
   {
+    "id": "niconico-san-3248644",
+    "title": "Niconico-san",
+    "platform": "switch",
+    "titleId": "01000DD029926000",
+    "publisher": "Regista",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/plrh352xse674fjukt98",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Niconico-san-3248644.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un'avventura horror ad alta velocità ambientata in un quartiere residenziale giapponese!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astro-chef-cosmic-kitchen-3242465",
+    "title": "Astro Chef: Cosmic Kitchen",
+    "platform": "switch",
+    "titleId": "0100F3D02B0E6000",
+    "publisher": "UMURO",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jpusapnxablwsy0nvtnp",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Astro-Chef-Cosmic-Kitchen-3242465.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "La galassia ha fame. Accendi i fornelli!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bodycamera-drone-edition-3248196",
+    "title": "BODYCAMERA: Drone Edition",
+    "platform": "switch",
+    "titleId": "0100F3E02B036000",
+    "publisher": "DEV 666",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/r7a0snwb5pwjhuemkoga",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/BODYCAMERA-Drone-Edition-3248196.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Individua il pericolo prima che ti scopra.\nSchiera il tuo drone. Salva l'ostaggio.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ball-scooping-friends-3248285",
+    "title": "Ball Scooping Friends",
+    "platform": "switch",
+    "titleId": "0100CA202A0BA000",
+    "publisher": "STP WORKS",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/na9wku85wb6oeqyai7gf",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Ball-Scooping-Friends-3248285.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Game Overview Experience the thrill of a Japanese festival with a unique twist! This online co-op game combines the fun of \"Ball Scooping\" (like goldfish scooping, but with balls!) and \"Shooting Gallery\" games.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moon-cleaner-3250415",
+    "title": "Moon Cleaner",
+    "platform": "switch",
+    "titleId": "01007C802B624000",
+    "publisher": "DEV 666",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ruipfvkdid8b6mz4f5nq",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Moon-Cleaner-3250415.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Pulisci la Luna. Forma la tua squadra.\nRaccogli sempre più suolo lunare.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reshine-3249670",
+    "title": "Reshine",
+    "platform": "switch",
+    "titleId": "01004E602AA14000",
+    "publisher": "Quite OK Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ii6skqxhqhspfssybjmw",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Reshine-3249670.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Elimina anni di polvere, ruggine e sporco per restaurare tesori dimenticati. Niente gestione, nessuna pressione. Solo un restauro rilassante e appagante, al tuo ritmo.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "final-kick-football-legends-3248296",
+    "title": "Final Kick Football Legends",
+    "platform": "switch",
+    "titleId": "0100505026012000",
+    "publisher": "Funbox Media",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/psvfwi0nccp0db8rd3mx",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch/Final-Kick-Football-Legends-3248296.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un emozionante gioco di calcio con rigori e calci di punizione.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relaywardens-3248273",
+    "title": "Relaywardens",
+    "platform": "switch",
+    "titleId": "0100AC402B4BE000",
+    "publisher": "Brainium Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jd6ief9iolc7prcftbwo",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Relaywardens-3248273.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "posiziona unità\nlivelli di sopravvivenza\npensa velocemente",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "feral-road-3248125",
+    "title": "Feral Road",
+    "platform": "switch",
+    "titleId": "01005B502AAC4000",
+    "publisher": "Brainium Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wr2ikwuaholqlazfbswr",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Feral-Road-3248125.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "potenzia il giocatore\nsopravvivi al livello\npensa velocemente",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "marupoyo-the-round-chick-s-adventure-6000",
     "title": "Marupoyo: The Round Chick's Adventure",
     "platform": "switch",
@@ -2019,6 +2553,39 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Sminuzza, scotta, friggi, gratina, versa, soffriggi, affetta, infilza nel nostro gioco cozy di cucina!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jaden-industries-cozy-automation-puzzler-3239413",
+    "title": "Jaden Industries: Cozy Automation Puzzler",
+    "platform": "switch2",
+    "titleId": "040056602A1E6000",
+    "publisher": "PUSHKA INTERACTIVE SOFTWARE",
+    "releaseDate": "2026-11-23",
+    "status": "released",
+    "genres": [
+      "Applicazione",
+      "Rompicapo",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kde6z0mdoogu2oue2acl",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Jaden-Industries-Cozy-Automation-Puzzler-3239413.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-23T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-23",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Jaden Industries è un rilassante rompicapo sulla costruzione di fabbriche.\n",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -3585,6 +4152,231 @@
     ]
   },
   {
+    "id": "carpet-cleaning-simulator-3248402",
+    "title": "Carpet Cleaning Simulator",
+    "platform": "switch2",
+    "titleId": "040055102AE0A000",
+    "publisher": "Regista",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vabahfexu7hn5dpzeu0l",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Carpet-Cleaning-Simulator-3248402.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Lava i tappeti, potenzia la tua attrezzatura e guadagna soldi!\nÈ proprio questo che lo rende così divertente!!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obby-battlegrounds-3248572",
+    "title": "Obby Battlegrounds",
+    "platform": "switch",
+    "titleId": "0100D1402AD54000",
+    "publisher": "RandomSpin Games",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "RPG",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/iiahegyuorpkfu9gyktz",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Obby-Battlegrounds-3248572.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "I banditi cercavano una preda facile. Ogni bandito che abbatti avvicina il boss, e al boss non piacerà affatto conoscerti.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cielvia-inherited-by-defeat-3248518",
+    "title": "Cielvia-Inherited By Defeat-",
+    "platform": "switch",
+    "titleId": "0100192029870000",
+    "publisher": "MomomoGameWorks",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "RPG",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vp31wihw1jnq4q0k0rxz",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Cielvia-Inherited-By-Defeat-3248518.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Azione Survivors-like tra luce e oscurità.\nEredita i poteri nemici e supera le sconfitte.\nLotta ancora e scopri la verità.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "liminal-flat-3248348",
+    "title": "Liminal Flat",
+    "platform": "switch",
+    "titleId": "0100E0402ACFC000",
+    "publisher": "Lunaria Games",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Avventura",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ozoxcilbcnboj8u47gsk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Liminal-Flat-3248348.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Alcuni appartamenti economici finiscono per costare molto più di quanto avresti immaginato. Noa si trasferisce in un vecchio appartamento con l’intenzione di ricominciare.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "purgatory-naraku-3244704",
+    "title": "Purgatory -NARAKU-",
+    "platform": "switch",
+    "titleId": "010068202ABD6000",
+    "publisher": "Gotcha Gotcha Games",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hvsum0v8w2te14eupk3e",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Purgatory-NARAKU-3244704.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Escape a mysterious facility filled with blood and madness.\nJoin Enri in this survival horror action game.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sforna-torte-o-muori-3246704",
+    "title": "Sforna torte o muori",
+    "platform": "switch",
+    "titleId": "0100D1202956A000",
+    "publisher": "PRIME",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Simulazione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ndtwojcl5sx8owkputba",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Sforna-torte-o-muori-3246704.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Cucina in fretta, sopravvivi più a lungo! Prepara torte, evadi gli ordini e sfuggi agli zombie. Non diventare il prossimo ingrediente!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skygrid-courier-3246608",
+    "title": "Skygrid Courier",
+    "platform": "switch",
+    "titleId": "010035702A790000",
+    "publisher": "eastasiasoft",
+    "releaseDate": "2026-11-18",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lnqetdfi4j9wn63aciuq",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Skygrid-Courier-3246608.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-18T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-18",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Trasporta passeggeri in taxi attraverso un paesaggio urbano cyberpunk con velocità e precisione!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "unicorn-academy-island-of-magic-3214101",
     "title": "Unicorn Academy: Island of Magic",
     "platform": "switch",
@@ -3643,6 +4435,72 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Ahoy, puzzle lovers! Set sail for the ultimate island-hopping treasure hunt!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gun-sprint-3244068",
+    "title": "Gun Sprint",
+    "platform": "switch",
+    "titleId": "0100C86029658000",
+    "publisher": "KAYAC",
+    "releaseDate": "2026-11-17",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vy5berveuzh7ol9wdxz2",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Gun-Sprint-3244068.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un gioco di corsa e sparatorie!\nSfrutta il rinculo per volare in avanti!\nSpara fino al traguardo!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gunboat-god-3245588",
+    "title": "Gunboat God",
+    "platform": "switch",
+    "titleId": "01005FC025E46000",
+    "publisher": "Fireshine Games",
+    "releaseDate": "2026-11-17",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Picchiaduro",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tlzgspmimhnzd54oo5rm",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Gunboat-God-3245588.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Diventa l’onnipotente Gunboat God in questo sparatutto fluido.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -168428,7 +169286,7 @@
   {
     "id": "faraway-train-4000",
     "title": "FARAWAY TRAIN",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "0100161019414000",
     "publisher": "AMATA",
     "releaseDate": "2025-10-22",
@@ -704259,47 +705117,6 @@
     ]
   },
   {
-    "id": "garbage-man-3230981",
-    "title": "Garbage Man",
-    "platform": "switch",
-    "titleId": "01006DB02A292000",
-    "publisher": "GAME NACIONAL",
-    "releaseDate": "2026-12-05",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Azione",
-      "Simulazione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/gxictuoy2g1jzwy5t3hr",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Garbage-Man-3230981.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-05T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "clovalia-sunlit-isle-3257003",
-    "title": "Clovalia: Sunlit Isle",
-    "platform": "switch",
-    "titleId": "0100FF202AA52000",
-    "publisher": "Downmeadowstreet",
-    "releaseDate": "2026-12-05",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Arcade",
-      "Avventura",
-      "Platform"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/x3kdmjet74clz9z0txtv",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Clovalia-Sunlit-Isle-3257003.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-05T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "coral-island-3246461",
     "title": "Coral Island",
     "platform": "switch2",
@@ -704770,6 +705587,27 @@
     "updates": []
   },
   {
+    "id": "picross-s-climax-3253836",
+    "title": "PICROSS S CLIMAX",
+    "platform": "switch2",
+    "titleId": "0400028029572000",
+    "publisher": "JUPITER",
+    "releaseDate": "2026-12-10",
+    "status": "upcoming",
+    "genres": [
+      "Educativo",
+      "Multiplayer",
+      "Rompicapo",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/gnoewkliddf3hbgqddch",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/PICROSS-S-CLIMAX-3253836.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "brew-dash-3244738",
     "title": "Brew & Dash",
     "platform": "switch2",
@@ -704850,6 +705688,25 @@
     "updates": []
   },
   {
+    "id": "elements-destiny-3248185",
+    "title": "Elements Destiny",
+    "platform": "switch",
+    "titleId": "0100F7001520A000",
+    "publisher": "Deck 13",
+    "releaseDate": "2026-12-15",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ekvvoe5dc83feao0ds17",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Elements-Destiny-3248185.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-15T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "forgotten-treasures-3255820",
     "title": "Forgotten Treasures",
     "platform": "switch",
@@ -704926,6 +705783,45 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 0,
     "lastUpdated": "2026-12-25T00:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "battle-toy-cars-3248632",
+    "title": "Battle Toy Cars",
+    "platform": "switch",
+    "titleId": "0100F7802AD42000",
+    "publisher": "SuperPowerUpGames",
+    "releaseDate": "2026-12-25",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Corse",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/odx8yshjfn9b120uv5ka",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Battle-Toy-Cars-3248632.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-25T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "miracles-of-jesus-3244080",
+    "title": "Miracles of Jesus",
+    "platform": "switch",
+    "titleId": "0100BE202A9AA000",
+    "publisher": "Nerd Games",
+    "releaseDate": "2026-12-25",
+    "status": "upcoming",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ehgjnnvt3y0sx7osrrwk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Miracles-of-Jesus-3244080.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-25T12:00:00Z",
     "updates": []
   },
   {
