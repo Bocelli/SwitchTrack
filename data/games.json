@@ -1,5 +1,72 @@
 [
   {
+    "id": "coral-island-3246461",
+    "title": "Coral Island",
+    "platform": "switch2",
+    "titleId": "0400823028B8A000",
+    "publisher": "Balor Games",
+    "releaseDate": "2026-12-07",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "RPG",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zago1mp6xvbeyxa3ojlu",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Coral-Island-3246461.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-07T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-07",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mouse-work-3239961",
+    "title": "Mouse Work",
+    "platform": "switch2",
+    "titleId": "0400428026AF4000",
+    "publisher": "PM Studios",
+    "releaseDate": "2026-12-07",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Multiplayer",
+      "Party"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vsswslici4usdhoboxek",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Mouse-Work-3239961.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-07T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-07",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "garbage-man-3230981",
     "title": "Garbage Man",
     "platform": "switch",
@@ -909,6 +976,131 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Command a party of bearers of the Brand, drawn into a vast Labyrinth. Recruit while exploring the Labyrinth in hope of finding a way out, its secrets will be revealed as you go deeper.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "console-archives-heavy-barrel-3259341",
+    "title": "Console Archives HEAVY BARREL",
+    "platform": "switch2",
+    "titleId": "04004E9028034000",
+    "publisher": "HAMSTER",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/q69cpuzhonybhptkn8lh",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Console-Archives-HEAVY-BARREL-3259341.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "THE ULTIMATE WEAPON THAT WILL BLOW YOU AWAY!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arcade-archives-2-tecmo-cup-3259385",
+    "title": "Arcade Archives 2 TECMO CUP",
+    "platform": "switch2",
+    "titleId": "0400A110293D0000",
+    "publisher": "HAMSTER",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jqgimbduyjdror4bku6u",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Arcade-Archives-2-TECMO-CUP-3259385.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "It's kickoff time! Enter the star player!!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arcade-archives-tecmo-cup-3259372",
+    "title": "Arcade Archives TECMO CUP",
+    "platform": "switch",
+    "titleId": "01005FD0293CE000",
+    "publisher": "HAMSTER",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nqunywqzzzcjvvqthz7y",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Arcade-Archives-TECMO-CUP-3259372.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "It's kickoff time! Enter the star player!!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "killer-clown-boy-his-final-show-3248462",
+    "title": "Killer Clown Boy: His Final Show",
+    "platform": "switch",
+    "titleId": "01005D702A42C000",
+    "publisher": "Red Fables",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Applicazione",
+      "Comunicazione",
+      "Lifestyle",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/o35i0fztvbhpynirsk9n",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Killer-Clown-Boy-His-Final-Show-3248462.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Painted smile, sharp eyes, and he’s only looking at you. \nGet under his makeup and unlock exclusive images!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -2442,6 +2634,234 @@
     ]
   },
   {
+    "id": "the-last-table-before-closing-3253776",
+    "title": "The Last Table Before Closing",
+    "platform": "switch",
+    "titleId": "0100FB8023E78000",
+    "publisher": "Lunaria Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Avventura",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w99wmy5sgbmwccram3pa",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Last-Table-Before-Closing-3253776.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Cinque clienti non si parlano da anni. Stasera hanno prenotato lo stesso tavolo con cinque nomi diversi. È l’ultima sera del caffè e Irene si ritrova con cinque prenotazioni per un solo tavolo.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-missing-room-3253887",
+    "title": "The Missing Room",
+    "platform": "switch",
+    "titleId": "0100C1502B3E6000",
+    "publisher": "Lunaria Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Avventura",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ixsjjznk9ucto7ogfake",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Missing-Room-3253887.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "La pianta del tuo appartamento mostra una stanza di troppo. La tua vicina dice che ieri ci hai dormito. Hai ricevuto le chiavi oggi. Ieri eri altrove. Eppure Mara racconta di averti visto in una stanza che non riesci a trovare.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "catgirls-midnight-paradise-3253961",
+    "title": "Catgirls: Midnight Paradise",
+    "platform": "switch",
+    "titleId": "010014102A57A000",
+    "publisher": "17Studio",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Party",
+      "Rompicapo",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tnm8hfmnc19wjvatfjrd",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Catgirls-Midnight-Paradise-3253961.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Ogni pezzo ti avvicina a uno splendido capolavoro!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tri6-infinite-2-3249596",
+    "title": "Tri6: Infinite 2",
+    "platform": "switch",
+    "titleId": "010051902791C000",
+    "publisher": "Clockwork Origins",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Corse",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vnce4fofguhu3xcreeny",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Tri6-Infinite-2-3249596.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Divertimento senza fine con potenziamenti, trappole e velocità al neon.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calculus-of-rot-3248113",
+    "title": "Calculus of Rot",
+    "platform": "switch",
+    "titleId": "0100AF902A6DC000",
+    "publisher": "Brainium Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mdmlknozgrjbnopa88e5",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Calculus-of-Rot-3248113.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "mosse strategiche\nlivello di sopravvivenza\npensa velocemente",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "killer-toys-2-3248596",
+    "title": "Killer Toys 2",
+    "platform": "switch",
+    "titleId": "0100B7202721A000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Sparatutto",
+      "Sparatutto in prima persona"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/untcufgs8io1vld6wckp",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Killer-Toys-2-3248596.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un frenetico e caotico FPS roguelike contro letali giocattoli assassini!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "where-are-leo-and-mia-jungle-adventure-3248426",
+    "title": "Where are Leo and Mia? Jungle Adventure",
+    "platform": "switch",
+    "titleId": "0100F0C02A200000",
+    "publisher": "TB Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Da tavolo",
+      "Educativo",
+      "Rompicapo",
+      "Study"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/salqrz9mdm40fnxjw9v0",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Where-are-Leo-and-Mia-Jungle-Adventure-3248426.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Avventuratevi nel cuore della giungla! Cercate Leo e Mia, nascosti tra paesaggi lussureggianti e vibranti, abitati da scimmie, tucani e tigri addormentate. ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "marupoyo-the-round-chick-s-adventure-6000",
     "title": "Marupoyo: The Round Chick's Adventure",
     "platform": "switch",
@@ -2553,6 +2973,37 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Sminuzza, scotta, friggi, gratina, versa, soffriggi, affetta, infilza nel nostro gioco cozy di cucina!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hadean-tactics-3245530",
+    "title": "Hadean Tactics",
+    "platform": "switch",
+    "titleId": "0100CA1015DEC000",
+    "publisher": "Emberfish Games",
+    "releaseDate": "2026-11-25",
+    "status": "released",
+    "genres": [
+      "Da tavolo",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vw4pnidefjo3rhtptjcg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Hadean-Tactics-3245530.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-25T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-25",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Hadean Tactics è un gioco roguelike di costruzione del mazzo che combina elementi autobattler per creare un'esperienza strategica unica.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -2684,6 +3135,38 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Esplora il mondo, mettiti alla prova e diventa una leggenda!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bird-rescue-3261590",
+    "title": "Bird Rescue",
+    "platform": "switch",
+    "titleId": "010027D02914A000",
+    "publisher": "Gametry",
+    "releaseDate": "2026-11-20",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/csc9nkf8gtscri8uhbh9",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Bird-Rescue-3261590.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-20T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-20",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Aim, shoot, and save adorable birds in Bird Rescue!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -4338,6 +4821,70 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Cucina in fretta, sopravvivi più a lungo! Prepara torte, evadi gli ordini e sfuggi agli zombie. Non diventare il prossimo ingrediente!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beauty-outfit-check-is-this-the-right-look-for-today-3261727",
+    "title": "Beauty Outfit Check! Is This the Right Look for Today?",
+    "platform": "switch",
+    "titleId": "0100A2802A53E000",
+    "publisher": "MASK",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Party",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ibetkh8fnpxw4sawuy5b",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Beauty-Outfit-Check-Is-This-the-Right-Look-for-Today-3261727.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Riesci a creare il look perfetto?",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dirty-little-puzzle-3-3248705",
+    "title": "Dirty Little Puzzle 3",
+    "platform": "switch",
+    "titleId": "0100901027C26000",
+    "publisher": "17Studio",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Party",
+      "Rompicapo",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ujocyv3gqew8kpnmzndd",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Dirty-Little-Puzzle-3-3248705.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Ogni pezzo ti avvicina alla perfezione!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -34109,6 +34656,37 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Valheim è un gioco collaborativo di esplorazione e sopravvivenza per 1-10 giocatori, ambientato in un mondo generato proceduralmente e ispirato alla mitologia norrena.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meccha-chameleon-3183499",
+    "title": "Meccha Chameleon",
+    "platform": "switch2",
+    "titleId": "0400B5B029444000",
+    "publisher": "LEMORION",
+    "releaseDate": "2026-09-09",
+    "status": "released",
+    "genres": [
+      "Comunicazione",
+      "Party"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mecchachameleon/16x9_MecchaChameleon_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Meccha-Chameleon-3183499.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-09-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-09-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Dipingiti il corpo e nasconditi!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -79166,6 +79744,37 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Strategic play is the key to victory!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aether-keepers-3132706",
+    "title": "Aether Keepers",
+    "platform": "switch",
+    "titleId": "0100BE5028568000",
+    "publisher": "Emprom Game",
+    "releaseDate": "2026-07-02",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Simulazione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/aetherkeepers/16x9_AetherKeepers_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Aether-Keepers-3132706.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-07-02T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-07-02",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "TD e Incrementale: Doppio divertimento!\nDifendi il nucleo a tutti i costi;\nStatistiche al top, puro mowing!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -705117,47 +705726,6 @@
     ]
   },
   {
-    "id": "coral-island-3246461",
-    "title": "Coral Island",
-    "platform": "switch2",
-    "titleId": "0400823028B8A000",
-    "publisher": "Balor Games",
-    "releaseDate": "2026-12-07",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "RPG",
-      "Simulazione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zago1mp6xvbeyxa3ojlu",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Coral-Island-3246461.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-07T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "mouse-work-3239961",
-    "title": "Mouse Work",
-    "platform": "switch2",
-    "titleId": "0400428026AF4000",
-    "publisher": "PM Studios",
-    "releaseDate": "2026-12-07",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Azione",
-      "Multiplayer",
-      "Party"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vsswslici4usdhoboxek",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Mouse-Work-3239961.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-07T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "ancestors-the-humankind-odyssey-3240187",
     "title": "Ancestors: The Humankind Odyssey",
     "platform": "switch2",
@@ -705608,6 +706176,27 @@
     "updates": []
   },
   {
+    "id": "farm-love-legend-transform-your-animals-into-anime-girls-3261615",
+    "title": "Farm Love Legend: Transform your Animals into Anime Girls",
+    "platform": "switch",
+    "titleId": "010017F025DDE000",
+    "publisher": "Red Fables",
+    "releaseDate": "2026-12-10",
+    "status": "upcoming",
+    "genres": [
+      "Lifestyle",
+      "RPG",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wzbqk4adtooouotvg1mx",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Farm-Love-Legend-Transform-your-Animals-into-Anime-Girls-3261615.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "brew-dash-3244738",
     "title": "Brew & Dash",
     "platform": "switch2",
@@ -705707,6 +706296,48 @@
     "updates": []
   },
   {
+    "id": "vector-trek-3249683",
+    "title": "Vector Trek",
+    "platform": "switch",
+    "titleId": "010088E02B102000",
+    "publisher": "Diplodocus Games",
+    "releaseDate": "2026-12-18",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fkowk54hbjrgzjgb16kp",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Vector-Trek-3249683.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-18T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "seedbo-and-that-time-the-sun-exploded-3249694",
+    "title": "Seedbo And That Time The Sun Exploded",
+    "platform": "switch",
+    "titleId": "0100FF902B11E000",
+    "publisher": "Diplodocus Games",
+    "releaseDate": "2026-12-18",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w7wmnnmzkdtbwthnusmy",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Seedbo-And-That-Time-The-Sun-Exploded-3249694.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-18T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "forgotten-treasures-3255820",
     "title": "Forgotten Treasures",
     "platform": "switch",
@@ -705725,6 +706356,47 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-19T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "clovalia-lush-fields-3261267",
+    "title": "Clovalia: Lush Fields",
+    "platform": "switch",
+    "titleId": "0100E5E02AAD4000",
+    "publisher": "Downmeadowstreet",
+    "releaseDate": "2026-12-19",
+    "status": "upcoming",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/af4yqskc6vtlle0t0ype",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Clovalia-Lush-Fields-3261267.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-19T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "polarity-war-3249608",
+    "title": "Polarity War",
+    "platform": "switch",
+    "titleId": "010005F02A96C000",
+    "publisher": "Relative Software",
+    "releaseDate": "2026-12-20",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/uvmgjzenx1paolapr7l4",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Polarity-War-3249608.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-20T12:00:00Z",
     "updates": []
   },
   {
