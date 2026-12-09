@@ -1,5 +1,221 @@
 [
   {
+    "id": "ninja-baseball-league-man-bases-loaded-3230779",
+    "title": "Ninja Baseball League-Man: Bases Loaded",
+    "platform": "switch2",
+    "titleId": "040064902938E000",
+    "publisher": "City Connection",
+    "releaseDate": "2026-12-09",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lk9xqlsrraxwoiuuqaku",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Ninja-Baseball-League-Man-Bases-Loaded-3230779.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "riders-republic-3244056",
+    "title": "Riders Republic",
+    "platform": "switch2",
+    "titleId": "04000C7027BF6000",
+    "publisher": "Ubisoft",
+    "releaseDate": "2026-12-09",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Corse",
+      "Multiplayer",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f9c3fo9anfihq8q4zcvk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Riders-Republic-3244056.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "riders-republic-premium-edition-3252702",
+    "title": "Riders Republic Premium Edition",
+    "platform": "switch2",
+    "titleId": "70070000038797",
+    "publisher": "Ubisoft",
+    "releaseDate": "2026-12-09",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Corse",
+      "Multiplayer",
+      "Sport"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/ridersrepublicpremiumedition/16x9_RidersRepublicPremiumEdition_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Riders-Republic-Premium-Edition-3252702.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yamigatari-for3st-3238265",
+    "title": "YAMIGATARI: FOR3ST",
+    "platform": "switch",
+    "titleId": "0100DBE02903E000",
+    "publisher": "eastasiasoft",
+    "releaseDate": "2026-12-09",
+    "status": "released",
+    "genres": [
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hwu872oddaffmoncootl",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/YAMIGATARI-FOR3ST-3238265.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parcel-simulator-3243995",
+    "title": "Parcel Simulator",
+    "platform": "switch2",
+    "titleId": "0400087028F00000",
+    "publisher": "Fellow Traveller",
+    "releaseDate": "2026-12-09",
+    "status": "released",
+    "genres": [
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ylrtb3hr48pg7uxveaid",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Parcel-Simulator-3243995.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guidus-zero-3258571",
+    "title": "Guidus Zero",
+    "platform": "switch",
+    "titleId": "0100A04022AEE000",
+    "publisher": "Com2uS Holdings",
+    "releaseDate": "2026-12-09",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/egpfaa840emnf1n1rizl",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Guidus-Zero-3258571.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aeruta-2000",
+    "title": "Aeruta",
+    "platform": "switch",
+    "titleId": "01003F501F012000",
+    "publisher": "GRAVITY GAME ARISE",
+    "releaseDate": "2026-12-09",
+    "genres": [
+      "Azione",
+      "Avventura",
+      "Gioco di ruolo (RPG)",
+      "Simulazione"
+    ],
+    "coverImage": "/covers/aeruta.jpg",
+    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000080761",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 0,
+    "lastUpdated": "2026-12-09T00:00:00Z",
+    "updates": []
+  },
+  {
     "id": "ancestors-the-humankind-odyssey-3240187",
     "title": "Ancestors: The Humankind Odyssey",
     "platform": "switch2",
@@ -325,6 +541,36 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Il prequel perduto a 8 bit di Xenon Valkyrie.\nUn enorme mondo labirintico da esplorare!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "where-the-heart-rests-3241934",
+    "title": "Where the Heart Rests",
+    "platform": "switch",
+    "titleId": "01002D90282F4000",
+    "publisher": "Ratalaika Games",
+    "releaseDate": "2026-12-04",
+    "status": "released",
+    "genres": [
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/irnohbc6vxotl27axody",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Where-the-Heart-Rests-3241934.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-04T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-04",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Yuel è determinato a fare la cosa giusta per suo fratello minore.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -1265,6 +1511,101 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Risolvi cruciverba, componi parole, colleziona carte e scopri curiosità affascinanti",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solitaire-world-cozy-anime-3253736",
+    "title": "Solitaire World - Cozy Anime",
+    "platform": "switch",
+    "titleId": "0100E2F028E66000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Da tavolo",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/uoezohsymcd9ryxa5ioq",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Solitaire-World-Cozy-Anime-3253736.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un classico solitario reinventato con un tocco anime.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "saka-doh-the-reversal-arts-3252361",
+    "title": "SAKA-DOH THE REVERSAL ARTS",
+    "platform": "switch",
+    "titleId": "0100C87028E48000",
+    "publisher": "Matrix",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Picchiaduro",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/encik6wq8emgojh53y34",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/SAKA-DOH-THE-REVERSAL-ARTS-3252361.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Swing big. Land a devastating blow!\nYou play as a martial artist. Use the momentum of your swing to punch and kick!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eggconsole-yokai-tantei-msx-3253432",
+    "title": "EGGCONSOLE YOKAI TANTEI MSX",
+    "platform": "switch",
+    "titleId": "0100B02029106000",
+    "publisher": "D4 Enterprise",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pl2x30w82fjbdjoy770k",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/EGGCONSOLE-YOKAI-TANTEI-MSX-3253432.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Control the fireball to defeat Yokai, but avoid your own blast. Become the YOKAI TANTEI, use strategy to rescue the trapped girl.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -3120,6 +3461,198 @@
     ]
   },
   {
+    "id": "tank-z-3248208",
+    "title": "TANK Z",
+    "platform": "switch",
+    "titleId": "01006C302AAF4000",
+    "publisher": "CFK",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/miaia7ltmpxit4o8rk8g",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/TANK-Z-3248208.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Il giorno in cui il mondo fu divorato dagli zombi,\nun ruggito d'acciaio segnò il contrattacco.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jewel-questline-3252374",
+    "title": "Jewel Questline",
+    "platform": "switch",
+    "titleId": "010054702ABE6000",
+    "publisher": "Eathrabaria",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fwuxmybqmtu6besaxm8a",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Jewel-Questline-3252374.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Match sparkling jewels, trigger satisfying cascades, and complete colourful objectives across a magical puzzle adventure. ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xegrader-plus-3253271",
+    "title": "XeGrader plus",
+    "platform": "switch",
+    "titleId": "010008F02A080000",
+    "publisher": "NAITO Tokihiro's Game",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Rompicapo",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/yzl2veiywha2yx017du8",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/XeGrader-plus-3253271.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Esplora, risolvi enigmi e scopri i segreti di un mondo fantasy in pixel art.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "colori-in-pixel-collezione-8-3253936",
+    "title": "Colori in pixel: Collezione 8",
+    "platform": "switch",
+    "titleId": "0100442029392000",
+    "publisher": "ToastieLabs",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/cvpzum9ucb7ed3zsjztg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Colori-in-pixel-Collezione-8-3253936.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un rilassante gioco da colorare con i numeri. Divertiti a completare una varietà di immagini con temi, complessità e dimensioni differenti.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spectator-3-3253971",
+    "title": "Spectator 3",
+    "platform": "switch",
+    "titleId": "010095802AB38000",
+    "publisher": "Neko Machine",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Azione",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/eoz7qiofm9ecwfqfx9r9",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Spectator-3-3253971.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "You’re not alone. You’re just the only one watching. ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zumba-christmas-marble-saga-3248656",
+    "title": "Zumba - Christmas Marble Saga",
+    "platform": "switch",
+    "titleId": "010050E028978000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Da tavolo",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/n8zqmlwcwc3aqjovpvet",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Zumba-Christmas-Marble-Saga-3248656.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Proteggi la magia del Natale: illumina, fai esplodere e salva il Polo Nord!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "marupoyo-the-round-chick-s-adventure-6000",
     "title": "Marupoyo: The Round Chick's Adventure",
     "platform": "switch",
@@ -3488,6 +4021,38 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Aim, shoot, and save adorable birds in Bird Rescue!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tricky-dog-3262728",
+    "title": "Tricky Dog",
+    "platform": "switch",
+    "titleId": "0100D1802AEC2000",
+    "publisher": "Upscale Studio",
+    "releaseDate": "2026-11-20",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tckh5rgoe0mulqtl0jbh",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Tricky-Dog-3262728.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-20T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-20",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Quattro Zampe. Dispetti Infiniti.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -5239,6 +5804,99 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Relaxing puzzles with beautiful animated anime girls.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "console-archives-the-firemen-2-pete-danny-3248390",
+    "title": "Console Archives THE FIREMEN 2: Pete & Danny",
+    "platform": "switch2",
+    "titleId": "04009E602702C000",
+    "publisher": "HAMSTER",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/spgxs8rdmommlquwulwf",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Console-Archives-THE-FIREMEN-2-Pete-Danny-3248390.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "The Firemen are coming to help!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "square-flow-3246724",
+    "title": "Square Flow",
+    "platform": "switch",
+    "titleId": "010086902AB56000",
+    "publisher": "Eathrabaria",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tcmxrxkmtqbtjcu8o1pn",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Square-Flow-3246724.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Guide colourful squares through clever paths in a relaxing puzzle experience.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d-day-assault-ww2-3246645",
+    "title": "D-Day Assault : WW2",
+    "platform": "switch",
+    "titleId": "010072502AC8A000",
+    "publisher": "GazeGames Interactive",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Simulazione",
+      "Sparatutto in prima persona"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mryogonw9zrr1bctwhb3",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/D-Day-Assault-WW2-3246645.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Uno sparatutto single-player dal ritmo frenetico ambientato durante la Seconda Guerra Mondiale.\nAzione intensa, armi leggendarie e pressione.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -706204,144 +706862,6 @@
     ]
   },
   {
-    "id": "aeruta-2000",
-    "title": "Aeruta",
-    "platform": "switch",
-    "titleId": "01003F501F012000",
-    "publisher": "GRAVITY GAME ARISE",
-    "releaseDate": "2026-12-09",
-    "genres": [
-      "Azione",
-      "Avventura",
-      "Gioco di ruolo (RPG)",
-      "Simulazione"
-    ],
-    "coverImage": "/covers/aeruta.jpg",
-    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000080761",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 0,
-    "lastUpdated": "2026-12-09T00:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "ninja-baseball-league-man-bases-loaded-3230779",
-    "title": "Ninja Baseball League-Man: Bases Loaded",
-    "platform": "switch2",
-    "titleId": "040064902938E000",
-    "publisher": "City Connection",
-    "releaseDate": "2026-12-09",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Azione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lk9xqlsrraxwoiuuqaku",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Ninja-Baseball-League-Man-Bases-Loaded-3230779.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-09T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "riders-republic-3244056",
-    "title": "Riders Republic",
-    "platform": "switch2",
-    "titleId": "04000C7027BF6000",
-    "publisher": "Ubisoft",
-    "releaseDate": "2026-12-09",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "Corse",
-      "Multiplayer",
-      "Sport"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f9c3fo9anfihq8q4zcvk",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Riders-Republic-3244056.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-09T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "riders-republic-premium-edition-3252702",
-    "title": "Riders Republic Premium Edition",
-    "platform": "switch2",
-    "titleId": "70070000038797",
-    "publisher": "Ubisoft",
-    "releaseDate": "2026-12-09",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "Corse",
-      "Multiplayer",
-      "Sport"
-    ],
-    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/ridersrepublicpremiumedition/16x9_RidersRepublicPremiumEdition_image500w.jpg",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Riders-Republic-Premium-Edition-3252702.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-09T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "yamigatari-for3st-3238265",
-    "title": "YAMIGATARI: FOR3ST",
-    "platform": "switch",
-    "titleId": "0100DBE02903E000",
-    "publisher": "eastasiasoft",
-    "releaseDate": "2026-12-09",
-    "status": "upcoming",
-    "genres": [
-      "Avventura"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hwu872oddaffmoncootl",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/YAMIGATARI-FOR3ST-3238265.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-09T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "parcel-simulator-3243995",
-    "title": "Parcel Simulator",
-    "platform": "switch2",
-    "titleId": "0400087028F00000",
-    "publisher": "Fellow Traveller",
-    "releaseDate": "2026-12-09",
-    "status": "upcoming",
-    "genres": [
-      "Rompicapo",
-      "Simulazione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ylrtb3hr48pg7uxveaid",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Parcel-Simulator-3243995.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-09T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "guidus-zero-3258571",
-    "title": "Guidus Zero",
-    "platform": "switch",
-    "titleId": "0100A04022AEE000",
-    "publisher": "Com2uS Holdings",
-    "releaseDate": "2026-12-09",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/egpfaa840emnf1n1rizl",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Guidus-Zero-3258571.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-09T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "professor-layton-and-the-new-world-of-steam",
     "title": "Professor Layton and the New World of Steam",
     "platform": "both",
@@ -706656,6 +707176,66 @@
     "updates": []
   },
   {
+    "id": "bubble-pop-party-3248438",
+    "title": "Bubble Pop Party",
+    "platform": "switch",
+    "titleId": "010029F0259C8000",
+    "publisher": "Max Interactive Studio",
+    "releaseDate": "2026-12-10",
+    "status": "upcoming",
+    "genres": [
+      "Da tavolo",
+      "Lifestyle",
+      "Rompicapo",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ygqgfsxmipadkgxq30tq",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Bubble-Pop-Party-3248438.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "sexy-christmas-santa-boys-3253623",
+    "title": "Sexy Christmas: Santa Boys",
+    "platform": "switch",
+    "titleId": "01006CD02A41C000",
+    "publisher": "Red Fables",
+    "releaseDate": "2026-12-10",
+    "status": "upcoming",
+    "genres": [
+      "Applicazione",
+      "Comunicazione",
+      "Lifestyle",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/i1gxjrefaw7p4lbptl5p",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Sexy-Christmas-Santa-Boys-3253623.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "seven-nights-ghost-2-3253462",
+    "title": "Seven Nights Ghost 2",
+    "platform": "switch",
+    "titleId": "010018302A444000",
+    "publisher": "TozukuGames",
+    "releaseDate": "2026-12-10",
+    "status": "upcoming",
+    "genres": [
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/d3xuqi43cnfqgrzj4147",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Seven-Nights-Ghost-2-3253462.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "brew-dash-3244738",
     "title": "Brew & Dash",
     "platform": "switch2",
@@ -706772,6 +707352,26 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-15T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "il-mio-ranch-di-unicorni-3253542",
+    "title": "Il mio ranch di unicorni",
+    "platform": "switch",
+    "titleId": "010061F026786000",
+    "publisher": "TREVA",
+    "releaseDate": "2026-12-17",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "Simulazione",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/v7ymvdare98woownukol",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Il-mio-ranch-di-unicorni-3253542.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
     "updates": []
   },
   {
@@ -707197,6 +707797,26 @@
     "updates": []
   },
   {
+    "id": "kite-fight-3253331",
+    "title": "Kite Fight",
+    "platform": "switch",
+    "titleId": "0100F1402B158000",
+    "publisher": "Piotr Rochala",
+    "releaseDate": "2027-01-07",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rm30asiyylebdyoqgyqg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Kite-Fight-3253331.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-07T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "13z-zodiac-trials",
     "title": "13Z: The Zodiac Trials",
     "platform": "both",
@@ -707332,6 +707952,26 @@
     "updates": []
   },
   {
+    "id": "spellwire-3253819",
+    "title": "Spellwire",
+    "platform": "switch",
+    "titleId": "0100DDD029FF0000",
+    "publisher": "Piotr Rochala",
+    "releaseDate": "2027-01-14",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Rompicapo",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jh2vyucij427uuhjf7qb",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Spellwire-3253819.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-14T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "heidi-s-legacy-mountains-calling-3225479",
     "title": "Heidi's Legacy : Mountains Calling",
     "platform": "switch",
@@ -707366,6 +708006,27 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/deqi8z1fmg6mexy0umsr",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Temtem-Swarm-3248308.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-21T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "halloween-hellweave-3248149",
+    "title": "Halloween Hellweave",
+    "platform": "switch",
+    "titleId": "010080F02AFC8000",
+    "publisher": "MifaGames",
+    "releaseDate": "2027-01-21",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bmqxfhhrkbwbbq8djdwu",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Halloween-Hellweave-3248149.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-01-21T12:00:00Z",
