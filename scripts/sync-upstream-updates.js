@@ -131,16 +131,17 @@ function isCurated(game) {
 }
 
 export async function runSync(options = {}) {
+  const dataFile = options.dataFile || DATA_FILE;
   console.log('========================================================');
   console.log('🔄 AVVIO SINCRONIZZAZIONE GIORNALIERA CATALOGO GIOCHI');
   console.log('========================================================');
 
-  if (!fs.existsSync(DATA_FILE)) {
-    console.error(`[SYNC] File non trovato: ${DATA_FILE}`);
+  if (!fs.existsSync(dataFile)) {
+    console.error(`[SYNC] File non trovato: ${dataFile}`);
     process.exit(1);
   }
 
-  const rawGames = fs.readFileSync(DATA_FILE, 'utf8');
+  const rawGames = fs.readFileSync(dataFile, 'utf8');
   const games = JSON.parse(rawGames);
   console.log(`[SYNC] Giochi nel database locale iniziale: ${games.length}`);
 
@@ -518,9 +519,9 @@ export async function runSync(options = {}) {
     });
 
     // Scrittura atomica
-    const tempFile = `${DATA_FILE}.tmp`;
+    const tempFile = `${dataFile}.tmp`;
     fs.writeFileSync(tempFile, JSON.stringify(games, null, 2), 'utf8');
-    fs.renameSync(tempFile, DATA_FILE);
+    fs.renameSync(tempFile, dataFile);
     console.log(`[SYNC] data/games.json aggiornato e salvato con successo! Nuova dimensione: ${games.length} giochi.`);
   } else {
     console.log(`[SYNC] Tutti i giochi sono già allineati alle ultime versioni upstream.`);

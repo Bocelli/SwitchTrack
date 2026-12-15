@@ -5,6 +5,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { store } from '../src/store.js';
@@ -305,32 +306,35 @@ test('Splatoon Raiders: verifica esclusiva Switch 2, patch v1.1.1 e copertina de
   assert.ok(searchRaiders.some(g => g.id === 'splatoon-raiders'), 'Ricerca splatoon raiders deve trovare il titolo');
 });
 
-test('The Duskbloods: verifica stato upcoming 2027 e assenza da ultimi aggiornamenti', () => {
+test('The Duskbloods: stato coerente con la data di uscita e assenza da ultimi aggiornamenti finché in arrivo', () => {
   store.load();
   const dusk = store.getGameById('the-duskbloods-switch2');
   assert.ok(dusk, 'The Duskbloods deve esistere nel catalogo');
-  assert.equal(dusk.status, 'upcoming', 'The Duskbloods NON è ancora uscito (rinviato al 2027)');
-  assert.ok(dusk.releaseDate >= '2027', 'Data di uscita nel 2027');
+  assert.ok(dusk.releaseDate, 'Deve avere una data di uscita');
   assert.equal(dusk.platform, 'switch2', 'Esclusiva Switch 2');
 
-  // Non deve comparire negli ultimi aggiornamenti rilasciati
+  const today = new Date().toISOString().slice(0, 10);
   const latest = store.getLatestUpdates(20);
-  assert.ok(!latest.some(u => u.gameId === 'the-duskbloods-switch2'), 'Non deve essere in ultimi aggiornamenti');
-
-  // Deve comparire nel filtro upcoming
   const upcoming = store.getGames({ platform: 'upcoming' });
-  assert.ok(upcoming.some(g => g.id === 'the-duskbloods-switch2'), 'Deve essere nel filtro upcoming');
+  if (dusk.releaseDate > today) {
+    assert.equal(dusk.status, 'upcoming', 'Con data futura deve essere upcoming');
+    assert.ok(!latest.some(u => u.gameId === 'the-duskbloods-switch2'), 'Non deve essere in ultimi aggiornamenti');
+    assert.ok(upcoming.some(g => g.id === 'the-duskbloods-switch2'), 'Deve essere nel filtro upcoming');
+  } else {
+    assert.equal(dusk.status, 'released', 'Dopo la data di uscita deve essere released');
+  }
 });
 
 test('Audit Giochi in Arrivo (Upcoming): zero copertine rotte, verifica fisica su disco e catalogo completo', () => {
   store.load();
   const upcoming = store.getGames({ platform: 'upcoming' });
   assert.ok(upcoming.length >= 20, 'Devono esserci tutti i giochi in arrivo censiti (almeno 20)');
+  const today = new Date().toISOString().slice(0, 10);
 
   // Verifica copertina Kirby
   const kirby = store.getGameById('kirby-and-the-world-beyond');
   assert.ok(kirby, 'Kirby deve esistere');
-  assert.equal(kirby.status, 'upcoming');
+  assert.equal(kirby.status, kirby.releaseDate > today ? 'upcoming' : 'released', 'Kirby: stato coerente con la data di uscita');
   assert.equal(kirby.coverImage, '/covers/kirby-and-the-world-beyond.png');
   const kirbyPath = path.resolve(__dirname, '../public' + kirby.coverImage);
   assert.ok(fs.existsSync(kirbyPath), 'La copertina di Kirby deve esistere fisicamente su disco');
@@ -353,18 +357,12 @@ test('Audit Giochi in Arrivo (Upcoming): zero copertine rotte, verifica fisica s
     }
   }
 
-  // Verifica titoli chiave in arrivo
-  const witchbrook = store.getGameById('witchbrook');
-  assert.ok(witchbrook, 'Witchbrook deve esistere tra i giochi in arrivo');
-  assert.equal(witchbrook.status, 'upcoming');
-
-  const layton = store.getGameById('professor-layton-and-the-new-world-of-steam');
-  assert.ok(layton, 'Professor Layton deve esistere tra i giochi in arrivo');
-  assert.equal(layton.status, 'upcoming');
-
-  const metroid = store.getGameById('metroid-ravenous-switch2');
-  assert.ok(metroid, 'Metroid Ravenous deve esistere tra i giochi in arrivo');
-  assert.equal(metroid.status, 'upcoming');
+  // Verifica titoli chiave: esistono e lo stato segue la data di uscita
+  for (const id of ['witchbrook', 'professor-layton-and-the-new-world-of-steam', 'metroid-ravenous-switch2']) {
+    const g = store.getGameById(id);
+    assert.ok(g, `${id} deve esistere nel catalogo`);
+    assert.equal(g.status, g.releaseDate > today ? 'upcoming' : 'released', `${id}: stato coerente con la data di uscita`);
+  }
 
   // Verifica che TUTTI i giochi in arrivo abbiano copertine raster (JPG/PNG) fisiche e zero SVG segnaposto
   for (const up of upcoming) {
@@ -383,30 +381,47 @@ test('The Legend of Zelda: Ocarina of Time Switch 2: lancio 5 novembre 2026, sta
   const oot = store.getGameById('zelda-ocarina-of-time-switch2');
   assert.ok(oot, 'Zelda Ocarina of Time Switch 2 deve esistere nel catalogo');
   assert.equal(oot.status, 'released', 'Dopo il 5 novembre 2026 deve essere nello stato released');
-  assert.equal(oot.currentVersion, 'v1.0.1', 'Deve avere la versione v1.0.1 post Day-One patch');
   assert.equal(oot.releaseDate, '2026-11-05', 'Data di lancio ufficiale');
   assert.ok(oot.updates.length >= 2, 'Deve avere sia l\'annuncio che la patch Day-One');
+  assert.equal(oot.currentVersion, oot.updates[0].version, 'La versione corrente deve essere l\'ultima della lista');
 
-  const dayOne = oot.updates[0];
-  assert.equal(dayOne.version, 'v1.0.1');
+  const dayOne = oot.updates.find(u => u.version === 'v1.0.1');
+  assert.ok(dayOne, 'Deve esistere la patch Day-One v1.0.1');
   assert.equal(dayOne.releaseDate, '2026-11-05');
   assert.ok(dayOne.title.includes('Day-One Patch v1.0.1'));
   assert.ok(dayOne.changelog.some(c => c.includes('VRR')), 'Changelog deve citare calibrazione VRR');
-
-  // Verifica versione aggiornata
-  assert.equal(oot.currentVersion, 'v1.0.1');
 });
 
 test('Automatic Calendar Transition Engine: transizione automatica giochi da upcoming a released con patch Day-One', async () => {
   const { runSync } = await import('../scripts/sync-upstream-updates.js');
-  const result = await runSync({ now: '2026-11-06T12:00:00Z' });
-  assert.ok(result, 'runSync deve restituire un oggetto con i risultati');
-  assert.equal(typeof result.updatedGamesCount, 'number');
 
-  store.load();
-  const oot = store.getGameById('zelda-ocarina-of-time-switch2');
-  assert.equal(oot.status, 'released', 'Zelda deve essere released');
-  assert.equal(oot.currentVersion, 'v1.0.1', 'Zelda deve mantenere la patch Day-One v1.0.1');
+  // Lavora su una copia temporanea: il test non deve modificare data/games.json
+  const games = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../data/games.json'), 'utf8'));
+  const ootIdx = games.findIndex(g => g.id === 'zelda-ocarina-of-time-switch2');
+  assert.ok(ootIdx >= 0, 'Zelda Ocarina of Time deve esistere nel catalogo');
+  games[ootIdx] = {
+    ...games[ootIdx],
+    status: 'upcoming',
+    currentVersion: 'v1.0.0',
+    updates: games[ootIdx].updates.filter(u => u.version !== 'v1.0.1')
+  };
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'switchtrack-test-'));
+  const tmpFile = path.join(tmpDir, 'games.json');
+  fs.writeFileSync(tmpFile, JSON.stringify(games), 'utf8');
+
+  try {
+    const result = await runSync({ now: '2026-11-06T12:00:00Z', dataFile: tmpFile });
+    assert.ok(result, 'runSync deve restituire un oggetto con i risultati');
+    assert.equal(typeof result.updatedGamesCount, 'number');
+
+    const after = JSON.parse(fs.readFileSync(tmpFile, 'utf8'));
+    const oot = after.find(g => g.id === 'zelda-ocarina-of-time-switch2');
+    assert.equal(oot.status, 'released', 'Zelda deve essere released');
+    assert.equal(oot.currentVersion, 'v1.0.1', 'Zelda deve ricevere la patch Day-One v1.0.1');
+    assert.ok(oot.updates.some(u => u.version === 'v1.0.1'), 'La patch Day-One deve essere nella lista');
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 });
 
 test('Automated Nintendo eShop Discovery Engine: ingestione sistematica Switch & Switch 2 (Stellar Blade, ecc.)', () => {
