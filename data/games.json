@@ -98,6 +98,68 @@
     ]
   },
   {
+    "id": "dome-keeper-deluxe-edition-3267389",
+    "title": "Dome Keeper Deluxe Edition",
+    "platform": "switch",
+    "titleId": "70070000042326",
+    "publisher": "Raw Fury",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/domekeeperdeluxeedition/16x9_DomeKeeperDeluxeEdition_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Dome-Keeper-Deluxe-Edition-3267389.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Scava - difendi - sviluppa",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dome-keeper-3266033",
+    "title": "Dome Keeper",
+    "platform": "switch",
+    "titleId": "0100316025376000",
+    "publisher": "Raw Fury",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/q5nvngbkvygf94ohblbp",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Dome-Keeper-3266033.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Scava - difendi - sviluppa",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "liquid-cat-3258574",
     "title": "Liquid Cat",
     "platform": "switch",
@@ -967,6 +1029,163 @@
     ]
   },
   {
+    "id": "linked-escape-3263553",
+    "title": "Linked Escape",
+    "platform": "switch",
+    "titleId": "01004F802ADA6000",
+    "publisher": "Eathrabaria",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/b2zkza6vvan9jdfh04ve",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Linked-Escape-3263553.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Guide two linked characters through a dangerous underground world where every movement affects both of them. ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "robert-on-earth-3264870",
+    "title": "Robert on Earth",
+    "platform": "switch",
+    "titleId": "0100C9E02AC62000",
+    "publisher": "Ocean Media",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "RPG",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/itbnbupq8xw6yvfvami2",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Robert-on-Earth-3264870.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "L'agricoltura rilassante incontra l'avventura post-apocalittica!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solitaire-realms-dragons-3259411",
+    "title": "Solitaire Realms - Dragons",
+    "platform": "switch",
+    "titleId": "0100324029D34000",
+    "publisher": "TB Games",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Da tavolo",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/eqpiq0uxuerj4rcv1mbg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Solitaire-Realms-Dragons-3259411.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un classico solitario reinventato con un tocco leggendario.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eggconsole-holy-grail-pc-8801-3260247",
+    "title": "EGGCONSOLE HOLY GRAIL PC-8801",
+    "platform": "switch",
+    "titleId": "0100961029F9E000",
+    "publisher": "D4 Enterprise",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wofo5nbzufr6qf8ldiib",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/EGGCONSOLE-HOLY-GRAIL-PC-8801-3260247.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "An ultra-hard action RPG! Seek the Holy Grail in the labyrinth! Evolving stages, hidden treasures, and split-second decisions. Can your wits and skill survive?",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math-pals-number-circus-3260298",
+    "title": "Math Pals – Number Circus",
+    "platform": "switch",
+    "titleId": "01003E1026EC6000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Educativo",
+      "Rompicapo",
+      "Study",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/yyankii09ivlo72ojw6x",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Math-Pals-Number-Circus-3260298.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Attraverso quiz divertenti, mondi colorati e una ripetizione intelligente.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "ninja-baseball-league-man-bases-loaded-3230779",
     "title": "Ninja Baseball League-Man: Bases Loaded",
     "platform": "switch2",
@@ -1345,6 +1564,104 @@
     ]
   },
   {
+    "id": "the-agefield-high-rock-the-school-greyhill-incident-double-pack-3267440",
+    "title": "The Agefield High: Rock the School & Greyhill Incident Double Pack",
+    "platform": "switch2",
+    "titleId": "70070000041804",
+    "publisher": "Perpetual Europe",
+    "releaseDate": "2026-12-07",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Picchiaduro",
+      "Simulazione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/agefieldhighrocktheschoolandgreyhillincidentdoublepack/16x9_AgefieldHighRockTheSchoolAndGreyhillIncidentDoublePack_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/The-Agefield-High-Rock-the-School-Greyhill-Incident-Double-Pack-3267440.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-07T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-07",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Il pacchetto doppio con Agefield High: Rock the School e Greyhill Incident riunisce due avventure complete per Nintendo Switch, invitandoti ad affrontare i classici alieni grigi che invadono Greyhill e a rivivere la nostalgia degli anni del liceo ne",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agefield-high-rock-the-school-3261328",
+    "title": "Agefield High: Rock the School",
+    "platform": "switch2",
+    "titleId": "04005560291E0000",
+    "publisher": "Perpetual Europe",
+    "releaseDate": "2026-12-07",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Picchiaduro",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mp5ezebixucbk4wgjpfj",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Agefield-High-Rock-the-School-3261328.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-07T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-07",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "RITORNO AI PRIMI ANNI 2000",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-hokko-world-bundle-3267648",
+    "title": "The Hokko World Bundle",
+    "platform": "switch",
+    "titleId": "70070000041626",
+    "publisher": "Team17",
+    "releaseDate": "2026-12-07",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "RPG",
+      "Simulazione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/thehokkoworldbundle/16x9_TheHokkoWorldBundle_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Hokko-World-Bundle-3267648.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-07T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-07",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Incluso in questo pacchetto: Hokko Life è un simulatore sociale all'insegna dell'amicizia e della creatività. Questa tranquilla cittadina di campagna ha bisogno di te, e della tua inventiva, per diventare una piccola perla tutta da ammirare.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "garbage-man-3230981",
     "title": "Garbage Man",
     "platform": "switch",
@@ -1601,6 +1918,72 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Cinque giochi accoglienti, infinite stanze, un solo semplice obiettivo: far sentire ogni spazio come casa.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a-game-about-digging-a-hole-together-3261254",
+    "title": "A Game About Digging A Hole™ Together",
+    "platform": "switch2",
+    "titleId": "0400C0E029208000",
+    "publisher": "Rokaplay",
+    "releaseDate": "2026-12-04",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Multiplayer",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qac8stivvryhqxtgjiwh",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/A-Game-About-Digging-A-Hole-Together-3261254.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-04T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-04",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un gioco minimalista in cui scavare una buca in spiaggia, ora con gli amici.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "golf-up-bundle-vol-3-3267426",
+    "title": "Golf Up Bundle Vol 3",
+    "platform": "switch",
+    "titleId": "70070000041174",
+    "publisher": "SuperPowerUpGames",
+    "releaseDate": "2026-12-04",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Multiplayer",
+      "Simulazione",
+      "Sport"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/golfupbundlevol3/16x9_GolfUpBundleVol3_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Golf-Up-Bundle-Vol-3-3267426.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-04T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-04",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Divertiti con 2 giochi in 1 con questo irresistibile pack di giochi di Golf!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -2827,6 +3210,101 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Afferra il bisturi e segui il ritmo: ogni grazioso peluche nasconde un segreto, e il Sindaco vuole scoprire di cosa si tratta.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remothered-red-nun-s-legacy-deluxe-edition-3267302",
+    "title": "Remothered: Red Nun's Legacy - Deluxe Edition",
+    "platform": "switch2",
+    "titleId": "70070000041419",
+    "publisher": "Stormind Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/remotheredrednunslegacydeluxeedition/16x9_RemotheredRedNunsLegacyDeluxeEdition_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-Deluxe-Edition-3267302.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Affronta la Red Nun con il gioco completo, e immergiti con l'artbook digitale e la colonna sonora originale del leggendario compositore Akira Yamaoka e di Aram Shahbazians.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remothered-red-nun-s-legacy-deluxe-upgrade-3267277",
+    "title": "Remothered: Red Nun's Legacy - Deluxe Upgrade",
+    "platform": "switch2",
+    "titleId": "0400DF802A248000",
+    "publisher": "Stormind Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/drfxuckjgwi8wiekdxza",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-Deluxe-Upgrade-3267277.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Il Deluxe Upgrade di Remothered: Red Nun’s Legacy contiene l'artbook digitale e la colonna sonora originale del leggendario compositore Akira Yamaoka e di Aram Shahbazians.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yummy-girl-cocoa-dream-3259398",
+    "title": "Yummy Girl: Cocoa Dream",
+    "platform": "switch",
+    "titleId": "0100C2802A898000",
+    "publisher": "17Studio",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Party",
+      "Rompicapo",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/yl6to34ydebqkswfqkyb",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Yummy-Girl-Cocoa-Dream-3259398.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Relaxing puzzles with beautiful animated anime girls.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -13793,6 +14271,39 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Space Rock Breaker è una breve esperienza incrementale. Estrai asteroidi con armi potenti, passa il minerale nella macchina Plinko e usa le ricompense per aumentare la tua potenza.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retro-video-store-simulator-3251578",
+    "title": "Retro Video Store Simulator",
+    "platform": "switch",
+    "titleId": "0100D74029450000",
+    "publisher": "Burgeq Media Games",
+    "releaseDate": "2026-10-30",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qrqmotmm8j2iltuzwcfy",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Retro-Video-Store-Simulator-3251578.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-10-30T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-10-30",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Build your retro store and bring classic nostalgia back to life.\n",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -204222,7 +204733,7 @@
   {
     "id": "minami-lane-0000",
     "title": "Minami Lane",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "0100A4B01F740000",
     "publisher": "Seaven Studio",
     "releaseDate": "2024-08-15",
@@ -708883,6 +709394,27 @@
     "updates": []
   },
   {
+    "id": "zumba-world-holiday-saga-3264718",
+    "title": "Zumba World - Holiday Saga",
+    "platform": "switch",
+    "titleId": "01005F8029DD4000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-12-17",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Rompicapo",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/szh267awfadkwu8cesr2",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Zumba-World-Holiday-Saga-3264718.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "vector-trek-3249683",
     "title": "Vector Trek",
     "platform": "switch",
@@ -709141,6 +709673,27 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-26T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "file-bmr-01208-3264096",
+    "title": "File.BMR.01208",
+    "platform": "switch",
+    "titleId": "010019702A96A000",
+    "publisher": "Butterfly",
+    "releaseDate": "2026-12-28",
+    "status": "upcoming",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qva4dpjpta0imqoju490",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/File-BMR-01208-3264096.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-28T12:00:00Z",
     "updates": []
   },
   {
@@ -709807,6 +710360,25 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/m0pr6wqdou36coohvr84",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Mirth-Island-3232451.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-28T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "tropico-7-special-edition-3266045",
+    "title": "Tropico 7 - Special Edition",
+    "platform": "switch2",
+    "titleId": "04003690287D4000",
+    "publisher": "KalypsoMediaGroup",
+    "releaseDate": "2027-01-28",
+    "status": "upcoming",
+    "genres": [
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/svyjcroqax5s3ad2d4g2",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Tropico-7-Special-Edition-3266045.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-01-28T12:00:00Z",
