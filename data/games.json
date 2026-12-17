@@ -1,5 +1,267 @@
 [
   {
+    "id": "il-mio-ranch-di-unicorni-3253542",
+    "title": "Il mio ranch di unicorni",
+    "platform": "switch",
+    "titleId": "010061F026786000",
+    "publisher": "TREVA",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Simulazione",
+      "Sport"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/v7ymvdare98woownukol",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Il-mio-ranch-di-unicorni-3253542.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mystery-suspect-3253762",
+    "title": "Mystery Suspect",
+    "platform": "switch",
+    "titleId": "01008FE02AC30000",
+    "publisher": "Super Villain Games",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Da tavolo",
+      "Rompicapo",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/v0nq3p7qbmnfgzzbggrs",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Mystery-Suspect-3253762.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fantasy-of-eden-3263464",
+    "title": "Fantasy of Eden",
+    "platform": "switch",
+    "titleId": "0100BFA029D98000",
+    "publisher": "HUNTERS",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wk78ihirnyymg6xzzpvr",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Fantasy-of-Eden-3263464.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "little-lagoon-3264943",
+    "title": "Little Lagoon",
+    "platform": "switch",
+    "titleId": "010010B02B02A000",
+    "publisher": "RandomSpin Games",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Lifestyle",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ismhwdetla1z1wd3y5g1",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Little-Lagoon-3264943.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dice-gambit-3255931",
+    "title": "Dice Gambit",
+    "platform": "switch",
+    "titleId": "01005A8027D26000",
+    "publisher": "Silesia Games",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Da tavolo",
+      "RPG",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/oam5tza0dbzszlyfogcj",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Dice-Gambit-3255931.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mamokko-3259424",
+    "title": "Mamokko",
+    "platform": "switch",
+    "titleId": "0100D430296E8000",
+    "publisher": "AlignmentSharp",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dyk7b5jptnraxfzgzsxc",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Mamokko-3259424.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zumba-world-holiday-saga-3264718",
+    "title": "Zumba World - Holiday Saga",
+    "platform": "switch",
+    "titleId": "01005F8029DD4000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Rompicapo",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/szh267awfadkwu8cesr2",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Zumba-World-Holiday-Saga-3264718.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "get-fit-warrior-workout-3264843",
+    "title": "GET FIT - Warrior Workout",
+    "platform": "switch",
+    "titleId": "0100C4C0288EE000",
+    "publisher": "EpiXR Games",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Lifestyle",
+      "Simulazione",
+      "Sport",
+      "Training"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f4axh9cendttxaoqmw3g",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/GET-FIT-Warrior-Workout-3264843.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Allenati con professionisti, supera i tuoi limiti e rafforza il tuo corpo a ogni sessione! ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "elements-destiny-3248185",
     "title": "Elements Destiny",
     "platform": "switch",
@@ -1186,6 +1448,68 @@
     ]
   },
   {
+    "id": "arctic-eggs-3261240",
+    "title": "Arctic Eggs",
+    "platform": "switch",
+    "titleId": "01000ED026AEC000",
+    "publisher": "Critical Reflex",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xucx4hssj76m5tvowdvt",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Arctic-Eggs-3261240.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Fritto da entrambi i lati. Come sempre.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "attack-at-dawn-north-africa-3264757",
+    "title": "Attack at Dawn: North Africa",
+    "platform": "switch",
+    "titleId": "010020101C97E000",
+    "publisher": "Ocean Media",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nligewr3fe1txae4hmhl",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Attack-at-Dawn-North-Africa-3264757.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Attack at Dawn è un gioco di strategia sulla Seconda guerra mondiale che unisce azione in tempo reale e profondità operativa, su splendide mappe del Nord Africa.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "ninja-baseball-league-man-bases-loaded-3230779",
     "title": "Ninja Baseball League-Man: Bases Loaded",
     "platform": "switch2",
@@ -1459,6 +1783,36 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "raider-kid-and-the-ruby-chest-3251351",
+    "title": "Raider Kid and the Ruby Chest",
+    "platform": "switch",
+    "titleId": "0100B34029F1C000",
+    "publisher": "Finite Reflection Studios",
+    "releaseDate": "2026-12-08",
+    "status": "released",
+    "genres": [
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kivkjxrxirszz8iznm7e",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Raider-Kid-and-the-Ruby-Chest-3251351.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-08T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-08",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Torna a tempi più semplici con Raider Kid, un mini metroidvania retrò.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -3312,6 +3666,38 @@
     ]
   },
   {
+    "id": "the-spotter-dig-or-die-3259354",
+    "title": "The Spotter: Dig or Die",
+    "platform": "switch",
+    "titleId": "01009DA02A5EC000",
+    "publisher": "Doghowl Games",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rmoe0lkddszf10vavgg7",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Spotter-Dig-or-Die-3259354.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Scava di giorno, combatti di notte in questo mix di miniera e Tower Defense",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "dragon-quest-monsters-il-regno-sfiorito-0000",
     "title": "DRAGON QUEST MONSTERS: Il regno sfiorito",
     "platform": "switch2",
@@ -3375,6 +3761,37 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "step-theater-3246509",
+    "title": "STEP THEATER",
+    "platform": "switch2",
+    "titleId": "040033C02A002000",
+    "publisher": "NB Games",
+    "releaseDate": "2026-12-02",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Musica"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/md33mt3wgouwoytuxm6j",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/STEP-THEATER-3246509.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-02T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-02",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "WELCOME TO THE “STEP THEATER” :)",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -5827,6 +6244,38 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Puzzle rilassanti con bellissime ragazze anime animate.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "catch-to-fish-3262036",
+    "title": "Catch To Fish",
+    "platform": "switch",
+    "titleId": "01001BC02B030000",
+    "publisher": "Kanuni Games",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jo9oenqfpdxbtjhiboks",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Catch-To-Fish-3262036.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Lancia la lenza, recupera la preda… e preparati quando la preda reagisce.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -709277,144 +709726,6 @@
     ]
   },
   {
-    "id": "il-mio-ranch-di-unicorni-3253542",
-    "title": "Il mio ranch di unicorni",
-    "platform": "switch",
-    "titleId": "010061F026786000",
-    "publisher": "TREVA",
-    "releaseDate": "2026-12-17",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Simulazione",
-      "Sport"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/v7ymvdare98woownukol",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Il-mio-ranch-di-unicorni-3253542.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-17T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "mystery-suspect-3253762",
-    "title": "Mystery Suspect",
-    "platform": "switch",
-    "titleId": "01008FE02AC30000",
-    "publisher": "Super Villain Games",
-    "releaseDate": "2026-12-17",
-    "status": "upcoming",
-    "genres": [
-      "Da tavolo",
-      "Rompicapo",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/v0nq3p7qbmnfgzzbggrs",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Mystery-Suspect-3253762.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-17T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "fantasy-of-eden-3263464",
-    "title": "Fantasy of Eden",
-    "platform": "switch",
-    "titleId": "0100BFA029D98000",
-    "publisher": "HUNTERS",
-    "releaseDate": "2026-12-17",
-    "status": "upcoming",
-    "genres": [
-      "RPG"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wk78ihirnyymg6xzzpvr",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Fantasy-of-Eden-3263464.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-17T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "little-lagoon-3264943",
-    "title": "Little Lagoon",
-    "platform": "switch",
-    "titleId": "010010B02B02A000",
-    "publisher": "RandomSpin Games",
-    "releaseDate": "2026-12-17",
-    "status": "upcoming",
-    "genres": [
-      "Lifestyle",
-      "Simulazione",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ismhwdetla1z1wd3y5g1",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Little-Lagoon-3264943.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-17T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "dice-gambit-3255931",
-    "title": "Dice Gambit",
-    "platform": "switch",
-    "titleId": "01005A8027D26000",
-    "publisher": "Silesia Games",
-    "releaseDate": "2026-12-17",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "Da tavolo",
-      "RPG",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/oam5tza0dbzszlyfogcj",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Dice-Gambit-3255931.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-17T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "mamokko-3259424",
-    "title": "Mamokko",
-    "platform": "switch",
-    "titleId": "0100D430296E8000",
-    "publisher": "AlignmentSharp",
-    "releaseDate": "2026-12-17",
-    "status": "upcoming",
-    "genres": [
-      "RPG"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dyk7b5jptnraxfzgzsxc",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Mamokko-3259424.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-17T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "zumba-world-holiday-saga-3264718",
-    "title": "Zumba World - Holiday Saga",
-    "platform": "switch",
-    "titleId": "01005F8029DD4000",
-    "publisher": "EpiXR Games",
-    "releaseDate": "2026-12-17",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Avventura",
-      "Rompicapo",
-      "Sparatutto"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/szh267awfadkwu8cesr2",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Zumba-World-Holiday-Saga-3264718.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-17T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "vector-trek-3249683",
     "title": "Vector Trek",
     "platform": "switch",
@@ -709552,6 +709863,26 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zsnekzqwx6kop59l6stq",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Croc-s-World-Construction-Kit-3-3253493.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-21T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "spore-wars-3264553",
+    "title": "Spore Wars",
+    "platform": "switch",
+    "titleId": "010077802B110000",
+    "publisher": "Piotr Rochala",
+    "releaseDate": "2026-12-21",
+    "status": "upcoming",
+    "genres": [
+      "Azione",
+      "Party",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ctpsixkhkpzrvgrm2gqk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Spore-Wars-3264553.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-21T12:00:00Z",
@@ -710172,6 +710503,27 @@
     "updates": []
   },
   {
+    "id": "horse-runner-dx-3253447",
+    "title": "Horse Runner DX",
+    "platform": "switch",
+    "titleId": "010007A025154000",
+    "publisher": "Mat Makes Games",
+    "releaseDate": "2027-01-21",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Corse",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/omd4ab9bmwpm580i43op",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Horse-Runner-DX-3253447.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-21T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "voivod-the-nuclear-warrior-3244749",
     "title": "Voivod: The Nuclear Warrior",
     "platform": "switch",
@@ -710723,6 +711075,27 @@
         ]
       }
     ]
+  },
+  {
+    "id": "living-dead-outbreak-3253419",
+    "title": "Living Dead Outbreak",
+    "platform": "switch",
+    "titleId": "01003D2028CC2000",
+    "publisher": "QUByte Interactive",
+    "releaseDate": "2027-03-04",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Sparatutto",
+      "Sparatutto in prima persona"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/livingdeadoutbreak/16x9_LivingDeadOutbreak_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Living-Dead-Outbreak-3253419.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-03-04T12:00:00Z",
+    "updates": []
   },
   {
     "id": "petal-runner-3227350",
