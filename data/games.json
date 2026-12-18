@@ -1,5 +1,104 @@
 [
   {
+    "id": "vector-trek-3249683",
+    "title": "Vector Trek",
+    "platform": "switch",
+    "titleId": "010088E02B102000",
+    "publisher": "Diplodocus Games",
+    "releaseDate": "2026-12-18",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fkowk54hbjrgzjgb16kp",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Vector-Trek-3249683.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-18T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-18",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seedbo-and-that-time-the-sun-exploded-3249694",
+    "title": "Seedbo And That Time The Sun Exploded",
+    "platform": "switch",
+    "titleId": "0100FF902B11E000",
+    "publisher": "Diplodocus Games",
+    "releaseDate": "2026-12-18",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w7wmnnmzkdtbwthnusmy",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Seedbo-And-That-Time-The-Sun-Exploded-3249694.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-18T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-18",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "legend-of-hand-3253479",
+    "title": "Legend of Hand",
+    "platform": "switch",
+    "titleId": "010050702AC80000",
+    "publisher": "Ratalaika Games",
+    "releaseDate": "2026-12-18",
+    "status": "released",
+    "genres": [
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/q8joqxh09dsvi0a0opx4",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Legend-of-Hand-3253479.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-18T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-18",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "il-mio-ranch-di-unicorni-3253542",
     "title": "Il mio ranch di unicorni",
     "platform": "switch",
@@ -709724,66 +709823,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "vector-trek-3249683",
-    "title": "Vector Trek",
-    "platform": "switch",
-    "titleId": "010088E02B102000",
-    "publisher": "Diplodocus Games",
-    "releaseDate": "2026-12-18",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Avventura",
-      "Azione",
-      "Sparatutto"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fkowk54hbjrgzjgb16kp",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Vector-Trek-3249683.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-18T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "seedbo-and-that-time-the-sun-exploded-3249694",
-    "title": "Seedbo And That Time The Sun Exploded",
-    "platform": "switch",
-    "titleId": "0100FF902B11E000",
-    "publisher": "Diplodocus Games",
-    "releaseDate": "2026-12-18",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Avventura",
-      "Azione",
-      "Platform"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w7wmnnmzkdtbwthnusmy",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Seedbo-And-That-Time-The-Sun-Exploded-3249694.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-18T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "legend-of-hand-3253479",
-    "title": "Legend of Hand",
-    "platform": "switch",
-    "titleId": "010050702AC80000",
-    "publisher": "Ratalaika Games",
-    "releaseDate": "2026-12-18",
-    "status": "upcoming",
-    "genres": [
-      "Avventura"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/q8joqxh09dsvi0a0opx4",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Legend-of-Hand-3253479.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-18T12:00:00Z",
-    "updates": []
   },
   {
     "id": "forgotten-treasures-3255820",
