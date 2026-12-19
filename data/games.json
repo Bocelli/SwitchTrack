@@ -1,5 +1,73 @@
 [
   {
+    "id": "forgotten-treasures-3255820",
+    "title": "Forgotten Treasures",
+    "platform": "switch",
+    "titleId": "010060D01FF0E000",
+    "publisher": "GAME NACIONAL",
+    "releaseDate": "2026-12-19",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Platform",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ukhavcaqrq2v6ddvnpzo",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Forgotten-Treasures-3255820.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clovalia-lush-fields-3261267",
+    "title": "Clovalia: Lush Fields",
+    "platform": "switch",
+    "titleId": "0100E5E02AAD4000",
+    "publisher": "Downmeadowstreet",
+    "releaseDate": "2026-12-19",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/af4yqskc6vtlle0t0ype",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Clovalia-Lush-Fields-3261267.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "vector-trek-3249683",
     "title": "Vector Trek",
     "platform": "switch",
@@ -354,6 +422,102 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Allenati con professionisti, supera i tuoi limiti e rafforza il tuo corpo a ogni sessione! ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-precinct-3270092",
+    "title": "The Precinct",
+    "platform": "switch2",
+    "titleId": "040064C0294EC000",
+    "publisher": "Kwalee",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Simulazione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/h214keheiyg6ewlr0cbr",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/The-Precinct-3270092.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Ripulisci Averno City come poliziotto in erba in questo sandbox noir al neon",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cats-in-pixels-by-louisselle-3264567",
+    "title": "Cats in Pixels by Louisselle",
+    "platform": "switch",
+    "titleId": "0100BA402828E000",
+    "publisher": "Minicactus Games",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/grijkwk4t2dbsheu2io8",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Cats-in-Pixels-by-Louisselle-3264567.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Sfoglia il quaderno dell’artista pixel Louisselle e trova tutti i gattini nascosti tra le sue splendide pixel art!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rocky-castle-3264689",
+    "title": "Rocky Castle",
+    "platform": "switch",
+    "titleId": "01002D202B09A000",
+    "publisher": "isTom Games",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/aua78uibul88oqhwbkii",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Rocky-Castle-3264689.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Eroi minuscoli. Torri gigantesche. Cadute epiche!\nSchiva trappole folli e scala fino in cima!\nScegli la tua mascotte. Conquista il castello!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -1602,6 +1766,228 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Attack at Dawn è un gioco di strategia sulla Seconda guerra mondiale che unisce azione in tempo reale e profondità operativa, su splendide mappe del Nord Africa.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alphadia-f-nintendo-switch-2-edition-3265431",
+    "title": "Alphadia F – Nintendo Switch™ 2 Edition",
+    "platform": "switch2",
+    "titleId": "0100065029936000",
+    "publisher": "KEMCO",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "RPG",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xbauwk0jfeqorlcuvmky",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Nintendo-Switch-2-Edition/Alphadia-F-Nintendo-Switch-2-Edition-3265431.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Risveglia il potere dell'energi in un classico RPG fantasy!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "border-town-3264830",
+    "title": "Border Town",
+    "platform": "switch",
+    "titleId": "01004FB02AB76000",
+    "publisher": "Ocean Media",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "RPG",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/cw7xsbbscdoyhz1zmrjd",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Border-Town-3264830.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Riporta Border Town all'antico splendore in un GDR sandbox open world ambientato in un regno fantastico.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "screw-puzzle-mansion-makeover-3264807",
+    "title": "Screw Puzzle Mansion Makeover",
+    "platform": "switch",
+    "titleId": "0100C9102AF78000",
+    "publisher": "Ocean Media",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/trjgn0aamusiwszudfic",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Screw-Puzzle-Mansion-Makeover-3264807.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Togli le viti, fai cadere le assi e ricostruisci una villa in rovina, stanza dopo stanza, in questo accogliente rompicapo!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hentai-puzzle-club-3264820",
+    "title": "Hentai Puzzle Club",
+    "platform": "switch",
+    "titleId": "01008E102A9A0000",
+    "publisher": "17Studio",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Party",
+      "Rompicapo",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wdcmezdh9mkrpb6lmtex",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Hentai-Puzzle-Club-3264820.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Completa puzzle colorati con affascinanti ragazze anime, sblocca nuove illustrazioni e goditi momenti indimenticabili!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relics-through-time-3263541",
+    "title": "Relics Through Time",
+    "platform": "switch",
+    "titleId": "0100A3C02AE30000",
+    "publisher": "Eathrabaria",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f4bhb8g0kl6tx4b6klcs",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Relics-Through-Time-3263541.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Travel through history and uncover the secrets of mysterious relics in a time-spanning puzzle adventure. ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dark-fantasy-girls-2-3264784",
+    "title": "Dark Fantasy Girls 2",
+    "platform": "switch",
+    "titleId": "01007B302B01A000",
+    "publisher": "17Studio",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Rompicapo",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kd7hffsbhyruibxigvq3",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Dark-Fantasy-Girls-2-3264784.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un nuovo capitolo: Entra in un mondo di dark fantasy, eroine affascinanti e puzzle incantevoli!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vacation-wonders-hidden-quest-collector-s-edition-3263479",
+    "title": "Vacation Wonders Hidden Quest Collector's Edition",
+    "platform": "switch",
+    "titleId": "01007F202B074000",
+    "publisher": "Ocean Media",
+    "releaseDate": "2026-12-10",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/khe1inljuc2qojqgkbon",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Vacation-Wonders-Hidden-Quest-Collector-s-Edition-3263479.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-10T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-10",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Parti per un viaggio indimenticabile tra gli angoli più accoglienti e pittoreschi della natura e della città.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -64525,7 +64911,7 @@
   {
     "id": "ravenswatch-e000",
     "title": "Ravenswatch",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "0100E6701DF4E000",
     "publisher": "Nacon",
     "releaseDate": "2025-01-23",
@@ -134773,7 +135159,7 @@
   {
     "id": "rollercoaster-tycoon-3-complete-edition-8000",
     "title": "RollerCoaster Tycoon 3 Complete Edition",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "01004900113F8000",
     "publisher": "Atari",
     "releaseDate": "2020-09-24",
@@ -258357,6 +258743,36 @@
         "changelog": [
           "Miglioramenti generali della stabilità di sistema per ottimizzare l'esperienza utente.",
           "Correzioni di bug minori e ottimizzazioni di performance per Nintendo Switch."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nintendo-today-2786335",
+    "title": "Nintendo Today!",
+    "platform": "switch",
+    "titleId": "0100000002786335",
+    "publisher": "Nintendo",
+    "releaseDate": "2025-03-27",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/smart_device_9/nintendo_today/2x1_SmartDevice_NintendoToday_IT_it_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-dispositivi-smart/Nintendo-Today--2786335.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2025-03-27T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2025-03-27",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Nintendo Today! è un'app per dispositivi smart che ti fornisce aggiornamenti quotidiani su Nintendo, in base ai tuoi interessi.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -709825,48 +710241,6 @@
     ]
   },
   {
-    "id": "forgotten-treasures-3255820",
-    "title": "Forgotten Treasures",
-    "platform": "switch",
-    "titleId": "010060D01FF0E000",
-    "publisher": "GAME NACIONAL",
-    "releaseDate": "2026-12-19",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Avventura",
-      "Platform",
-      "Rompicapo"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ukhavcaqrq2v6ddvnpzo",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Forgotten-Treasures-3255820.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-19T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "clovalia-lush-fields-3261267",
-    "title": "Clovalia: Lush Fields",
-    "platform": "switch",
-    "titleId": "0100E5E02AAD4000",
-    "publisher": "Downmeadowstreet",
-    "releaseDate": "2026-12-19",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Arcade",
-      "Avventura",
-      "Platform"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/af4yqskc6vtlle0t0ype",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Clovalia-Lush-Fields-3261267.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-19T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "polarity-war-3249608",
     "title": "Polarity War",
     "platform": "switch",
@@ -709960,6 +710334,25 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zrgasgp7n1xux5t2uq8a",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Ooe-3253291.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-24T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "canyon-gliding-3264646",
+    "title": "Canyon Gliding",
+    "platform": "switch",
+    "titleId": "010008702B38A000",
+    "publisher": "Parta Games",
+    "releaseDate": "2026-12-24",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/eryxp2slgstzvajabbwa",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Canyon-Gliding-3264646.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-24T12:00:00Z",
@@ -711342,6 +711735,42 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-04-07T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "mega-man-dual-override-3269152",
+    "title": "Mega Man: Dual Override",
+    "platform": "switch2",
+    "titleId": "04004370299E6000",
+    "publisher": "CAPCOM",
+    "releaseDate": "2027-04-23",
+    "status": "upcoming",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ik3zgjijuvf7cfmifcja",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Mega-Man-Dual-Override-3269152.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-04-23T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "mega-man-dual-override-deluxe-edition-3271033",
+    "title": "Mega Man: Dual Override Deluxe Edition",
+    "platform": "switch2",
+    "titleId": "70070000042026",
+    "publisher": "CAPCOM",
+    "releaseDate": "2027-04-23",
+    "status": "upcoming",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/megamandualoverridedeluxeedition_1/16x9_MegaManDualOverrideDeluxeEdition_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Mega-Man-Dual-Override-Deluxe-Edition-3271033.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-04-23T12:00:00Z",
     "updates": []
   },
   {
