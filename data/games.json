@@ -1,5 +1,38 @@
 [
   {
+    "id": "polarity-war-3249608",
+    "title": "Polarity War",
+    "platform": "switch",
+    "titleId": "010005F02A96C000",
+    "publisher": "Relative Software",
+    "releaseDate": "2026-12-20",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/uvmgjzenx1paolapr7l4",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Polarity-War-3249608.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-20T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-20",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "forgotten-treasures-3255820",
     "title": "Forgotten Treasures",
     "platform": "switch",
@@ -710239,26 +710272,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "polarity-war-3249608",
-    "title": "Polarity War",
-    "platform": "switch",
-    "titleId": "010005F02A96C000",
-    "publisher": "Relative Software",
-    "releaseDate": "2026-12-20",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Azione",
-      "Sparatutto"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/uvmgjzenx1paolapr7l4",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Polarity-War-3249608.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-20T12:00:00Z",
-    "updates": []
   },
   {
     "id": "croc-s-world-construction-kit-3-3253493",
