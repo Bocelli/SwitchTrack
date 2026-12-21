@@ -1,5 +1,72 @@
 [
   {
+    "id": "croc-s-world-construction-kit-3-3253493",
+    "title": "Croc's World Construction Kit 3",
+    "platform": "switch",
+    "titleId": "01006A402AAC6000",
+    "publisher": "Sprakelsoft",
+    "releaseDate": "2026-12-21",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zsnekzqwx6kop59l6stq",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Croc-s-World-Construction-Kit-3-3253493.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-21T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-21",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spore-wars-3264553",
+    "title": "Spore Wars",
+    "platform": "switch",
+    "titleId": "010077802B110000",
+    "publisher": "Piotr Rochala",
+    "releaseDate": "2026-12-21",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Party",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ctpsixkhkpzrvgrm2gqk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Spore-Wars-3264553.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-21T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-21",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "polarity-war-3249608",
     "title": "Polarity War",
     "platform": "switch",
@@ -96,6 +163,39 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sakura-trails-3265382",
+    "title": "Sakura Trails",
+    "platform": "switch",
+    "titleId": "010011F02AEE2000",
+    "publisher": "Downmeadowstreet",
+    "releaseDate": "2026-12-19",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/e2xlsmvcyhpdgxfy6ec8",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Sakura-Trails-3265382.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "It's sakura season!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -710272,47 +710372,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "croc-s-world-construction-kit-3-3253493",
-    "title": "Croc's World Construction Kit 3",
-    "platform": "switch",
-    "titleId": "01006A402AAC6000",
-    "publisher": "Sprakelsoft",
-    "releaseDate": "2026-12-21",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Arcade",
-      "Azione",
-      "Platform"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zsnekzqwx6kop59l6stq",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Croc-s-World-Construction-Kit-3-3253493.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-21T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "spore-wars-3264553",
-    "title": "Spore Wars",
-    "platform": "switch",
-    "titleId": "010077802B110000",
-    "publisher": "Piotr Rochala",
-    "releaseDate": "2026-12-21",
-    "status": "upcoming",
-    "genres": [
-      "Azione",
-      "Party",
-      "Sparatutto"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ctpsixkhkpzrvgrm2gqk",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Spore-Wars-3264553.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-21T12:00:00Z",
-    "updates": []
   },
   {
     "id": "chemical-mistake-3218705",
