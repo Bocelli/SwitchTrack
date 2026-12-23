@@ -201,6 +201,39 @@
     ]
   },
   {
+    "id": "star-battle-space-warship-commander-3274145",
+    "title": "Star Battle: Space Warship Commander",
+    "platform": "switch",
+    "titleId": "0100BB7028F46000",
+    "publisher": "CONSANN REAL ESTATE",
+    "releaseDate": "2026-12-19",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Sparatutto",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nh0rex4n1awxuf3edtvt",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Star-Battle-Space-Warship-Commander-3274145.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Command three unique spacecraft, complete challenging objectives, and defeat powerful enemies across the galaxy.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "vector-trek-3249683",
     "title": "Vector Trek",
     "platform": "switch",
@@ -295,6 +328,71 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a-night-duty-3273148",
+    "title": "A Night Duty",
+    "platform": "switch",
+    "titleId": "0100F5202AC6A000",
+    "publisher": "Achimphang Studio",
+    "releaseDate": "2026-12-18",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/z5xs8nwwo04tnh74gguu",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/A-Night-Duty-3273148.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-18T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-18",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Il tuo servizio come ufficiale dell'esercito sudcoreano è appena iniziato. Devi esaminare misteriose anomalie per porre fine a questa notte interminabile.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "all-about-chopsticks-3273076",
+    "title": "All About Chopsticks",
+    "platform": "switch",
+    "titleId": "010058202A8E2000",
+    "publisher": "Achimphang Studio",
+    "releaseDate": "2026-12-18",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nst7cykkk4gh55c2orww",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/All-About-Chopsticks-3273076.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-18T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-18",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Questo è un gioco estremamente difficile in cui provi a risolvere rompicapi basati sulla fisica usando le bacchette. ・Afferra il cibo e spostalo da un piatto all'altro con le bacchette per risolvere i rompicapi.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -658,6 +756,67 @@
     ]
   },
   {
+    "id": "skautfold-knight-s-end-3266015",
+    "title": "Skautfold: Knight's End",
+    "platform": "switch",
+    "titleId": "01009DA02809A000",
+    "publisher": "RED ART GAMES",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tar9fqmxy9qnecjelz85",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Skautfold-Knight-s-End-3266015.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Svela gli oscuri segreti della Waltham Industries in questo GDR con combattimenti a sequenza temporale, prima che l'umanità abbandoni la Terra.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phuket-paradise-3273150",
+    "title": "Phuket Paradise",
+    "platform": "switch",
+    "titleId": "0100CA302ADBE000",
+    "publisher": "Big Way",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ugnslydwwfmpv7rtyzir",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Phuket-Paradise-3273150.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Benvenuto in Phuket Paradise!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "elements-destiny-3248185",
     "title": "Elements Destiny",
     "platform": "switch",
@@ -718,6 +877,71 @@
         "changelog": [
           "Lancio ufficiale su Nintendo eShop per Nintendo Switch 2.",
           "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "you-re-nuts-3254223",
+    "title": "You're Nuts!",
+    "platform": "switch",
+    "titleId": "0100441027B38000",
+    "publisher": "EP Games",
+    "releaseDate": "2026-12-15",
+    "status": "released",
+    "genres": [
+      "Multiplayer",
+      "Party",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pxzhs8wvuc7hjfyqouky",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/You-re-Nuts--3254223.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-15T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-15",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Risolvi, crafta, potenzia, scappa. A modo tuo, da super cozy a quasi impossibile.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "my-painted-room-3266083",
+    "title": "My Painted Room",
+    "platform": "switch",
+    "titleId": "01007CE02B06E000",
+    "publisher": "REDDEER.GAMES",
+    "releaseDate": "2026-12-15",
+    "status": "released",
+    "genres": [
+      "Lifestyle",
+      "Party",
+      "Simulazione",
+      "Study"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/u5awbl7dhtbqmea0rulo",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/My-Painted-Room-3266083.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-15T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-15",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Dai colore allo spazio dei tuoi sogni in My Painted Room, un accogliente gioco di arredamento!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
       }
     ]
@@ -811,6 +1035,169 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Scava - difendi - sviluppa",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stardust-wish-of-witch-3251334",
+    "title": "STARDUST: Wish of Witch",
+    "platform": "switch2",
+    "titleId": "040020602A4F6000",
+    "publisher": "Silver Lining Interactive",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "RPG",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/cexythjdhazrmzluw5nz",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/STARDUST-Wish-of-Witch-3251334.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "STARDUST: Wish of Witch è un SRPG a turni per giocatore singolo in pixel art che reimmagina il fascino dei GdR di strategia classici per l'era moderna.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pack-it-part-time-master-3274149",
+    "title": "Pack it! Part-Time Master",
+    "platform": "switch",
+    "titleId": "01006D502A8DE000",
+    "publisher": "SAT-BOX",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Comunicazione",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/oqccv8w9zp2iycq1njxj",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Pack-it-Part-Time-Master-3274149.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Scansiona! Impila! La sfida definitiva per riempire il cestino!\nDiventa un maestro del lavoro part-time!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gnome-house-heist-burglin-simulator-3274147",
+    "title": "Gnome House Heist - Burglin Simulator",
+    "platform": "switch",
+    "titleId": "0100B9F02ADBC000",
+    "publisher": "Ethan FRoom",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Party",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/l7nbnn4iwp09psaob3ju",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Gnome-House-Heist-Burglin-Simulator-3274147.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Small gnomes, big heists, and endless trouble inside unsuspecting human homes.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "axis-football-2027-3266070",
+    "title": "Axis Football 2027",
+    "platform": "switch",
+    "titleId": "0100F6E029CD2000",
+    "publisher": "Upside Down Bird",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Simulazione",
+      "Sport",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zpyoxbnwdykezx2ay5pb",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Axis-Football-2027-3266070.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Axis Football 2027 è tornato con un gameplay fluido, personalizzazione infinita e la migliore modalità franchigia del settore!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-invincible-3265960",
+    "title": "The Invincible",
+    "platform": "switch",
+    "titleId": "01001C70249B8000",
+    "publisher": "11 bit studios",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Avventura",
+      "RPG"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/a0rcyf7jf4u3jhlcjwz7",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/The-Invincible-3265960.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Non ogni cosa, in ogni luogo, ci appartiene",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -9207,6 +9594,39 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Push colored crates onto their matching targets in a clever top-down puzzle challenge. ",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "love-is-in-small-things-3246656",
+    "title": "LOVE IS IN SMALL THINGS",
+    "platform": "switch",
+    "titleId": "010040102A846000",
+    "publisher": "TROOOZE",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Avventura",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lkkclc7bc7yjizp4jlr8",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/LOVE-IS-IN-SMALL-THINGS-3246656.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "A soothing hidden object game, presented through the hand drawn watercolour illustrations of Puuung, an illustrator loved all over the world!",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -38102,7 +38522,7 @@
   {
     "id": "touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-2000",
     "title": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "01007680281C2000",
     "publisher": "Alliance Arts",
     "releaseDate": "2026-09-09",
@@ -39305,6 +39725,38 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Dipingiti il corpo e nasconditi!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-deluxe-edition-3204375",
+    "title": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil Deluxe Edition",
+    "platform": "switch2",
+    "titleId": "70070000040163",
+    "publisher": "Alliance Arts",
+    "releaseDate": "2026-09-09",
+    "status": "released",
+    "genres": [
+      "Azione",
+      "Musica",
+      "Sparatutto"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/touhoukoumakyounewclassictheembodimentofscarletdevildeluxeedition_1/16x9_TouhouKoumakyouNewClassicTheEmbodimentOfScarletDevilDeluxeEdition_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Touhou-Koumakyou-New-Classic-the-Embodiment-of-Scarlet-Devil-Deluxe-Edition-3204375.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-09-09T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-09-09",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un'edizione deluxe che unisce lo sparatutto Touhou Koumakyou a un'app che permette di ascoltare oltre 30 brani in totale composti e arrangiati da ZUN",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -158314,7 +158766,7 @@
   {
     "id": "lake-6000",
     "title": "Lake",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "0100C6B010FD6000",
     "publisher": "Whitethorn Games",
     "releaseDate": "2024-02-15",
@@ -710490,6 +710942,27 @@
     "updates": []
   },
   {
+    "id": "lumi-a-cat-in-the-mist-3265387",
+    "title": "Lumi: A Cat in the Mist",
+    "platform": "switch",
+    "titleId": "01002CE02AF02000",
+    "publisher": "COMMANDO PANDA",
+    "releaseDate": "2026-12-25",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "RPG",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bfsbvkolrfwviggys9iv",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Lumi-A-Cat-in-the-Mist-3265387.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-25T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "egypt-farm-3259171",
     "title": "Egypt Farm",
     "platform": "switch",
@@ -710505,6 +710978,27 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/itczso8iydv7a2gc782c",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Egypt-Farm-3259171.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-26T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "scrapyard-baron-tycoon-3265400",
+    "title": "Scrapyard Baron Tycoon",
+    "platform": "switch",
+    "titleId": "010076D02AF8A000",
+    "publisher": "Downmeadowstreet",
+    "releaseDate": "2026-12-26",
+    "status": "upcoming",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/a34iy8u6e3tnwscwjtxk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Scrapyard-Baron-Tycoon-3265400.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-26T12:00:00Z",
@@ -710529,6 +711023,24 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-28T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "discopup-3273214",
+    "title": "DISCOPUP",
+    "platform": "switch",
+    "titleId": "01001D502A962000",
+    "publisher": "Parry Mechanics",
+    "releaseDate": "2026-12-29",
+    "status": "upcoming",
+    "genres": [
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w6wnncceim2amj1kjxzt",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/DISCOPUP-3273214.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-29T12:00:00Z",
     "updates": []
   },
   {
@@ -710628,6 +711140,27 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2026-12-31T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "castle-roguelike-3261208",
+    "title": "Castle Roguelike",
+    "platform": "switch",
+    "titleId": "010068B029A14000",
+    "publisher": "GAME NACIONAL",
+    "releaseDate": "2027-01-01",
+    "status": "upcoming",
+    "genres": [
+      "Altro",
+      "Avventura",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/uhftpbykdwp1vxlnmeal",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Castle-Roguelike-3261208.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-01T12:00:00Z",
     "updates": []
   },
   {
@@ -710746,6 +711279,25 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rm30asiyylebdyoqgyqg",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Kite-Fight-3253331.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-07T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "plushy-valley-3265982",
+    "title": "Plushy Valley",
+    "platform": "switch",
+    "titleId": "0100B1602B1BE000",
+    "publisher": "RandomSpin Games",
+    "releaseDate": "2027-01-07",
+    "status": "upcoming",
+    "genres": [
+      "Lifestyle",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jppwyzel0kkwhb3iavqy",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Plushy-Valley-3265982.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-01-07T12:00:00Z",
