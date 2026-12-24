@@ -1,5 +1,133 @@
 [
   {
+    "id": "chemical-mistake-3218705",
+    "title": "Chemical Mistake / ケミカルミステイク",
+    "platform": "switch",
+    "titleId": "010079902A262000",
+    "publisher": "MIZUBLUE GAMES",
+    "releaseDate": "2026-12-24",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Avventura",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kv0ykoedihkc28ghfb0i",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Chemical-Mistake--3218705.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-24T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-24",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ooe-3253291",
+    "title": "Ooe",
+    "platform": "switch",
+    "titleId": "0100BA20291FC000",
+    "publisher": "HuneX",
+    "releaseDate": "2026-12-24",
+    "status": "released",
+    "genres": [
+      "Avventura"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zrgasgp7n1xux5t2uq8a",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Ooe-3253291.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-24T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-24",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "canyon-gliding-3264646",
+    "title": "Canyon Gliding",
+    "platform": "switch",
+    "titleId": "010008702B38A000",
+    "publisher": "Parta Games",
+    "releaseDate": "2026-12-24",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/eryxp2slgstzvajabbwa",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Canyon-Gliding-3264646.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-24T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-24",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "big-hops-together-3256408",
+    "title": "Big Hops Together",
+    "platform": "switch2",
+    "titleId": "0400067029D56000",
+    "publisher": "Luckshot Games",
+    "releaseDate": "2026-12-24",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zrwjdhgz6um7ssaqjoc4",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Big-Hops-Together-3256408.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-24T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-24",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "A new kind of 3D platformer",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "croc-s-world-construction-kit-3-3253493",
     "title": "Croc's World Construction Kit 3",
     "platform": "switch",
@@ -817,6 +945,101 @@
     ]
   },
   {
+    "id": "arcade-archives-2-radical-radial-3269932",
+    "title": "Arcade Archives 2 RADICAL RADIAL",
+    "platform": "switch2",
+    "titleId": "04005B2029C60000",
+    "publisher": "HAMSTER",
+    "releaseDate": "2026-12-17",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/svvjn50zitjnrneeiuqt",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Arcade-Archives-2-RADICAL-RADIAL-3269932.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-17T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-17",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Put the pedal to the metal! This is our road. Power up and ride on through.",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-first-zombie-3274459",
+    "title": "THE FIRST ZOMBIE",
+    "platform": "switch",
+    "titleId": "010060B028C18000",
+    "publisher": "Phoenixx",
+    "releaseDate": "2026-12-16",
+    "status": "released",
+    "genres": [
+      "Azione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/hbqpliy9udkqnoliprbl",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/THE-FIRST-ZOMBIE-3274459.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-16T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-16",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Save the world—with the power of zombies. A “Reverse” Zombie Game Where Zombies Save the World. Make friends, make zombies, take over Tokyo!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dancin-divas-3250779",
+    "title": "Dancin' Divas",
+    "platform": "switch",
+    "titleId": "0100D3C028A50000",
+    "publisher": "eastasiasoft",
+    "releaseDate": "2026-12-16",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Multiplayer",
+      "Picchiaduro"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mh5mophgluifqv1861pe",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Dancin-Divas-3250779.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-16T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-16",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Riprenditi le strade e fallo con stile mentre ti metti in mostra in un'azione di combattimento in stile arcade!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "elements-destiny-3248185",
     "title": "Elements Destiny",
     "platform": "switch",
@@ -940,6 +1163,38 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Dai colore allo spazio dei tuoi sogni in My Painted Room, un accogliente gioco di arredamento!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commandos-origins-deluxe-edition-3267023",
+    "title": "Commandos: Origins - Deluxe Edition",
+    "platform": "switch2",
+    "titleId": "04009F402963C000",
+    "publisher": "KalypsoMediaGroup",
+    "releaseDate": "2026-12-15",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Multiplayer",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nnwj3kwmacyyscurabyd",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Commandos-Origins-Deluxe-Edition-3267023.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-15T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-15",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "ALLARME! Sei stato scelto per una missione che deciderà il destino del mondo intero.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -1198,6 +1453,39 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "Non ogni cosa, in ogni luogo, ci appartiene",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "driving-games-double-pack-car-racing-trucks-4x4-3274240",
+    "title": "Driving Games Double Pack – Car Racing, Trucks & 4x4",
+    "platform": "switch",
+    "titleId": "70070000041038",
+    "publisher": "Ana Raciula",
+    "releaseDate": "2026-12-14",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Corse",
+      "Simulazione"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/drivinggamesdoublepackcarracingtrucksand4x4/16x9_DrivingGamesDoublePackCarRacingTrucksAnd4x4_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Driving-Games-Double-Pack-Car-Racing-Trucks-4x4-3274240.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-14T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-14",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Drive across highways, conquer rugged terrain, and dominate the racetrack in three exciting driving experiences.",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -4703,6 +4991,39 @@
     ]
   },
   {
+    "id": "gods-of-olympus-capture-date-mythical-lovers-3248530",
+    "title": "Gods of Olympus: Capture & Date Mythical Lovers",
+    "platform": "switch",
+    "titleId": "01001AB02A420000",
+    "publisher": "Red Fables",
+    "releaseDate": "2026-12-03",
+    "status": "released",
+    "genres": [
+      "Lifestyle",
+      "RPG",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/q3dowaavpdnacmtidwye",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Gods-of-Olympus-Capture-Date-Mythical-Lovers-3248530.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-03T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-12-03",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Five minutes ago he was a Minotaur. Now he’s asking if you’re free Friday. \nCapture mythical beasts and unlock exclusive images!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "dragon-quest-monsters-il-regno-sfiorito-0000",
     "title": "DRAGON QUEST MONSTERS: Il regno sfiorito",
     "platform": "switch2",
@@ -7288,6 +7609,37 @@
     ]
   },
   {
+    "id": "find-the-needle-3248137",
+    "title": "Find the Needle",
+    "platform": "switch",
+    "titleId": "010045902B1D2000",
+    "publisher": "DEV 666",
+    "releaseDate": "2026-11-26",
+    "status": "released",
+    "genres": [
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jsybm8lvum4ik61sagn1",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Find-the-Needle-3248137.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Un minuscolo ago. Un enorme pagliaio.\nPrendi i tuoi attrezzi. Inizia la ricerca!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
     "id": "marupoyo-the-round-chick-s-adventure-6000",
     "title": "Marupoyo: The Round Chick's Adventure",
     "platform": "switch",
@@ -9627,6 +9979,70 @@
         "title": "Rilascio Ufficiale su Nintendo eShop",
         "changelog": [
           "A soothing hidden object game, presented through the hand drawn watercolour illustrations of Puuung, an illustrator loved all over the world!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obby-parkour-squid-escape-3246680",
+    "title": "Obby Parkour: Squid Escape",
+    "platform": "switch",
+    "titleId": "0100765029E92000",
+    "publisher": "PRIME",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Platform"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wakvain5ndqs7jlrltum",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Obby-Parkour-Squid-Escape-3246680.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "Supera ostacoli colorati, affronta percorsi in bicicletta e tenta un’audace fuga dalla prigione!",
+          "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
+          "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "samurai-love-ballad-song-of-radiance-3274404",
+    "title": "Samurai Love Ballad Song of Radiance",
+    "platform": "switch",
+    "titleId": "010071D0293D8000",
+    "publisher": "Voltage",
+    "releaseDate": "2026-11-19",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Comunicazione",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dnut4fcmf65oujnfed9p",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Samurai-Love-Ballad-Song-of-Radiance-3274404.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-11-19T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "releaseDate": "2026-11-19",
+        "type": "major",
+        "title": "Rilascio Ufficiale su Nintendo eShop",
+        "changelog": [
+          "A life-or-death romance set in the war-torn Sengoku period.\n“Can you really risk it all for love?!”",
           "Integrazione salvataggi cloud Nintendo Switch Online, controlli Joy-Con e supporto software day-one.",
           "Miglioramenti generali della stabilità di sistema per l'edizione di lancio."
         ]
@@ -524351,7 +524767,7 @@
   {
     "id": "demon-turf-2000",
     "title": "Demon Turf",
-    "platform": "switch",
+    "platform": "both",
     "titleId": "0100FF5015492000",
     "publisher": "Playtonic Friends",
     "releaseDate": "2021-11-04",
@@ -710826,63 +711242,6 @@
     ]
   },
   {
-    "id": "chemical-mistake-3218705",
-    "title": "Chemical Mistake / ケミカルミステイク",
-    "platform": "switch",
-    "titleId": "010079902A262000",
-    "publisher": "MIZUBLUE GAMES",
-    "releaseDate": "2026-12-24",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Avventura",
-      "Simulazione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kv0ykoedihkc28ghfb0i",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Chemical-Mistake--3218705.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-24T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "ooe-3253291",
-    "title": "Ooe",
-    "platform": "switch",
-    "titleId": "0100BA20291FC000",
-    "publisher": "HuneX",
-    "releaseDate": "2026-12-24",
-    "status": "upcoming",
-    "genres": [
-      "Avventura"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zrgasgp7n1xux5t2uq8a",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Ooe-3253291.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-24T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "canyon-gliding-3264646",
-    "title": "Canyon Gliding",
-    "platform": "switch",
-    "titleId": "010008702B38A000",
-    "publisher": "Parta Games",
-    "releaseDate": "2026-12-24",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Platform"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/eryxp2slgstzvajabbwa",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Canyon-Gliding-3264646.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-24T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "power-racing-bundle-4-0000",
     "title": "Power Racing Bundle 4",
     "platform": "switch",
@@ -711204,6 +711563,27 @@
     "updates": []
   },
   {
+    "id": "gravity-storm-first-mission-3274609",
+    "title": "Gravity Storm: First Mission",
+    "platform": "switch",
+    "titleId": "010070902A794000",
+    "publisher": "eastasiasoft",
+    "releaseDate": "2027-01-06",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Platform",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/nptcskxlxx37ycraihkt",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Gravity-Storm-First-Mission-3274609.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-06T12:00:00Z",
+    "updates": []
+  },
+  {
     "id": "armatus-3224362",
     "title": "Armatus",
     "platform": "switch2",
@@ -711298,6 +711678,47 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jppwyzel0kkwhb3iavqy",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Plushy-Valley-3265982.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-07T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "everholm-3269918",
+    "title": "Everholm",
+    "platform": "switch",
+    "titleId": "0100B7E01D2EA000",
+    "publisher": "indie.io",
+    "releaseDate": "2027-01-07",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "RPG",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kx5dkoq3qezi5ppgsf43",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Everholm-3269918.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-07T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "beyond-the-miles-3272706",
+    "title": "Beyond the Miles",
+    "platform": "switch",
+    "titleId": "0100ABD02B5D8000",
+    "publisher": "Andrei Ivashentsev",
+    "releaseDate": "2027-01-07",
+    "status": "upcoming",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Corse",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f0qcfbdbahqaengx76vz",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Beyond-the-Miles-3272706.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-01-07T12:00:00Z",
@@ -711574,6 +711995,27 @@
     ],
     "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/omd4ab9bmwpm580i43op",
     "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Horse-Runner-DX-3253447.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-01-21T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "crystals-of-irm-3256391",
+    "title": "Crystals of Irm",
+    "platform": "switch",
+    "titleId": "010057C01C24C000",
+    "publisher": "Deck 13",
+    "releaseDate": "2027-01-21",
+    "status": "upcoming",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "RPG",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wk9dltqbvjdqxtcrsvy9",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Crystals-of-Irm-3256391.html",
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-01-21T12:00:00Z",
