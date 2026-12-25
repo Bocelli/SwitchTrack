@@ -1,5 +1,124 @@
 [
   {
+    "id": "battle-toy-cars-3248632",
+    "title": "Battle Toy Cars",
+    "platform": "switch",
+    "titleId": "0100F7802AD42000",
+    "publisher": "SuperPowerUpGames",
+    "releaseDate": "2026-12-25",
+    "status": "released",
+    "genres": [
+      "Arcade",
+      "Azione",
+      "Corse",
+      "Sparatutto"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/odx8yshjfn9b120uv5ka",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Battle-Toy-Cars-3248632.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-25T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-25",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "miracles-of-jesus-3244080",
+    "title": "Miracles of Jesus",
+    "platform": "switch",
+    "titleId": "0100BE202A9AA000",
+    "publisher": "Nerd Games",
+    "releaseDate": "2026-12-25",
+    "status": "released",
+    "genres": [
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ehgjnnvt3y0sx7osrrwk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Miracles-of-Jesus-3244080.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-25T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-25",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lumi-a-cat-in-the-mist-3265387",
+    "title": "Lumi: A Cat in the Mist",
+    "platform": "switch",
+    "titleId": "01002CE02AF02000",
+    "publisher": "COMMANDO PANDA",
+    "releaseDate": "2026-12-25",
+    "status": "released",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "RPG",
+      "Rompicapo"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bfsbvkolrfwviggys9iv",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Lumi-A-Cat-in-the-Mist-3265387.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-25T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-25",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "power-racing-bundle-4-0000",
+    "title": "Power Racing Bundle 4",
+    "platform": "switch",
+    "titleId": "0100305027340000",
+    "publisher": "SuperPowerUpGames",
+    "releaseDate": "2026-12-25",
+    "genres": [
+      "Corse",
+      "Sport",
+      "Simulazione",
+      "Multiplayer"
+    ],
+    "coverImage": "/covers/power-racing-bundle-4.jpg",
+    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000118682",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 0,
+    "lastUpdated": "2026-12-25T00:00:00Z",
+    "updates": []
+  },
+  {
     "id": "chemical-mistake-3218705",
     "title": "Chemical Mistake / ケミカルミステイク",
     "platform": "switch",
@@ -711242,86 +711361,6 @@
     ]
   },
   {
-    "id": "power-racing-bundle-4-0000",
-    "title": "Power Racing Bundle 4",
-    "platform": "switch",
-    "titleId": "0100305027340000",
-    "publisher": "SuperPowerUpGames",
-    "releaseDate": "2026-12-25",
-    "genres": [
-      "Corse",
-      "Sport",
-      "Simulazione",
-      "Multiplayer"
-    ],
-    "coverImage": "/covers/power-racing-bundle-4.jpg",
-    "eshopUrl": "https://ec.nintendo.com/IT/it/titles/70010000118682",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 0,
-    "lastUpdated": "2026-12-25T00:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "battle-toy-cars-3248632",
-    "title": "Battle Toy Cars",
-    "platform": "switch",
-    "titleId": "0100F7802AD42000",
-    "publisher": "SuperPowerUpGames",
-    "releaseDate": "2026-12-25",
-    "status": "upcoming",
-    "genres": [
-      "Arcade",
-      "Azione",
-      "Corse",
-      "Sparatutto"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/odx8yshjfn9b120uv5ka",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Battle-Toy-Cars-3248632.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-25T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "miracles-of-jesus-3244080",
-    "title": "Miracles of Jesus",
-    "platform": "switch",
-    "titleId": "0100BE202A9AA000",
-    "publisher": "Nerd Games",
-    "releaseDate": "2026-12-25",
-    "status": "upcoming",
-    "genres": [
-      "Rompicapo"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ehgjnnvt3y0sx7osrrwk",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Miracles-of-Jesus-3244080.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-25T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "lumi-a-cat-in-the-mist-3265387",
-    "title": "Lumi: A Cat in the Mist",
-    "platform": "switch",
-    "titleId": "01002CE02AF02000",
-    "publisher": "COMMANDO PANDA",
-    "releaseDate": "2026-12-25",
-    "status": "upcoming",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "RPG",
-      "Rompicapo"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bfsbvkolrfwviggys9iv",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Lumi-A-Cat-in-the-Mist-3265387.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-25T12:00:00Z",
-    "updates": []
-  },
-  {
     "id": "egypt-farm-3259171",
     "title": "Egypt Farm",
     "platform": "switch",
@@ -712801,6 +712840,24 @@
     "currentVersion": "v1.0.0",
     "currentInternalVersion": 65536,
     "lastUpdated": "2027-04-07T12:00:00Z",
+    "updates": []
+  },
+  {
+    "id": "injustice-3-premium-edition-3272798",
+    "title": "Injustice™ 3: Premium Edition",
+    "platform": "switch2",
+    "titleId": "70070000041782",
+    "publisher": "WB Games",
+    "releaseDate": "2027-04-22",
+    "status": "upcoming",
+    "genres": [
+      "Picchiaduro"
+    ],
+    "coverImage": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/injustice3premiumedition/16x9_Injustice3PremiumEdition_image500w.jpg",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-per-Nintendo-Switch-2/Injustice-3-Premium-Edition-3272798.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2027-04-22T12:00:00Z",
     "updates": []
   },
   {
