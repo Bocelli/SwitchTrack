@@ -1,5 +1,73 @@
 [
   {
+    "id": "egypt-farm-3259171",
+    "title": "Egypt Farm",
+    "platform": "switch",
+    "titleId": "0100463029648000",
+    "publisher": "GAME NACIONAL",
+    "releaseDate": "2026-12-26",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Lifestyle",
+      "Simulazione",
+      "Strategia"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/itczso8iydv7a2gc782c",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Egypt-Farm-3259171.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrapyard-baron-tycoon-3265400",
+    "title": "Scrapyard Baron Tycoon",
+    "platform": "switch",
+    "titleId": "010076D02AF8A000",
+    "publisher": "Downmeadowstreet",
+    "releaseDate": "2026-12-26",
+    "status": "released",
+    "genres": [
+      "Altro",
+      "Arcade",
+      "Rompicapo",
+      "Simulazione"
+    ],
+    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/a34iy8u6e3tnwscwjtxk",
+    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Scrapyard-Baron-Tycoon-3265400.html",
+    "currentVersion": "v1.0.0",
+    "currentInternalVersion": 65536,
+    "lastUpdated": "2026-12-26T12:00:00Z",
+    "updates": [
+      {
+        "version": "v1.0.0",
+        "previousVersion": "v0.9.0",
+        "internalVersion": 65536,
+        "releaseDate": "2026-12-26",
+        "type": "major",
+        "title": "Rilascio Ufficiale e Day-One Update (v1.0.0)",
+        "changelog": [
+          "Lancio ufficiale su Nintendo eShop per Nintendo Switch.",
+          "Miglioramenti generali della stabilità, ottimizzazione del caricamento e supporto controlli di sistema."
+        ]
+      }
+    ]
+  },
+  {
     "id": "battle-toy-cars-3248632",
     "title": "Battle Toy Cars",
     "platform": "switch",
@@ -711359,48 +711427,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "egypt-farm-3259171",
-    "title": "Egypt Farm",
-    "platform": "switch",
-    "titleId": "0100463029648000",
-    "publisher": "GAME NACIONAL",
-    "releaseDate": "2026-12-26",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Lifestyle",
-      "Simulazione",
-      "Strategia"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/itczso8iydv7a2gc782c",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Egypt-Farm-3259171.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-26T12:00:00Z",
-    "updates": []
-  },
-  {
-    "id": "scrapyard-baron-tycoon-3265400",
-    "title": "Scrapyard Baron Tycoon",
-    "platform": "switch",
-    "titleId": "010076D02AF8A000",
-    "publisher": "Downmeadowstreet",
-    "releaseDate": "2026-12-26",
-    "status": "upcoming",
-    "genres": [
-      "Altro",
-      "Arcade",
-      "Rompicapo",
-      "Simulazione"
-    ],
-    "coverImage": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/a34iy8u6e3tnwscwjtxk",
-    "eshopUrl": "https://www.nintendo.com/it-it/Giochi/Giochi-scaricabili-per-Nintendo-Switch/Scrapyard-Baron-Tycoon-3265400.html",
-    "currentVersion": "v1.0.0",
-    "currentInternalVersion": 65536,
-    "lastUpdated": "2026-12-26T12:00:00Z",
-    "updates": []
   },
   {
     "id": "file-bmr-01208-3264096",
